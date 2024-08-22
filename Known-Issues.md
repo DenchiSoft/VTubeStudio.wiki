@@ -17,7 +17,7 @@ For some users, removing the `Config` folder next to the `Live2DModels` folder h
 * NVIDIA webcam tracking is not supported.
 * Video output to other apps using the "Virtual Webcam" is not supported.
 * Video output to OBS using Spout2 is not supported. For proper transparent capture, only NDI can be used.
-* for transparent capture, [NDI should be used](https://github.com/DenchiSoft/VTubeStudio/wiki/Recording-Streaming-with-OBS#recording-with-obs-using-normal-game-capture-transparent-background), but it may cause high CPU usage.
+* For transparent capture, [NDI should be used](https://github.com/DenchiSoft/VTubeStudio/wiki/Recording-Streaming-with-OBS#recording-with-obs-using-normal-game-capture-transparent-background), but it may cause high CPU usage.
 
 
 
