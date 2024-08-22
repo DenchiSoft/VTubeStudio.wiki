@@ -28,6 +28,18 @@ Note that `pacman` cannot run without `sudo`. `pacman` is the package manager on
 
 `git` will help us download `OpenSeeFace`. Again, the package names might be different. Some packages you might already have installed.
 
+
+_Note:_ The equivalent commands for Ubuntu 24.04 to set up the python env are:
+```bash
+sudo add-apt-repository ppa:deadsnakes/ppa
+sudo apt update
+sudo apt-get install python3.9-distutils
+python3.9 -m pip install tomli
+virtualenv -p python3.9 env
+```
+
+
+
 ## Download/Install OpenSeeFace
 
 `$ git clone https://github.com/emilianavt/OpenSeeFace`
