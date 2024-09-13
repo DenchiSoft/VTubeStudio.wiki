@@ -4,6 +4,7 @@ Some random examples for stuff you can do with this:
 
 * Have a Twitch channel point redeem that changes your model automatically for 10 minutes.
 * Have chat commands that toggle expressions on your model. You could also restrict them so they can only be used by you or mods or channel VIPs, etc.
+* Have any bit donations over 100 bits turn on the Twitch Emote Dropper for a minute.
 * Automatically trigger a [Visual Effects Preset](https://github.com/DenchiSoft/VTubeStudio/wiki/Visual-Effects) for 10 seconds when a user donates 5 gift subs.
 * ...much more!!
 
