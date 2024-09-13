@@ -2,7 +2,11 @@
 
 For more info on VTube Studio Twitch functionality in general, check out the [[Twitch Interaction]] page.
 
-If you want to use Twitch Hotkey Triggers, make sure VTube Studio is **connected to Twitch and fully logged in**. Make sure the 
+If you want to use Twitch Hotkey Triggers, make sure VTube Studio is **connected to Twitch and fully logged in**. Also, make sure the feature is turned on.
+
+_Note:_ This feature will also let you record Twitch all Twitch chat and events such as subs, follows, etc., in the VTube Studio logs. This is turned off by default. If your chat is very fast, you should definitely not turn this on because it can impact performance.
+
+[[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/twitch_hotkey_trigger_ex_feature.png]]
 
 ## Setting up Twitch Triggers for your Hotkeys
 
