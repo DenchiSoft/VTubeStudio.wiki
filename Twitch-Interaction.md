@@ -18,11 +18,11 @@ You can also revoke authorization from VTube Studio in your [Twitch account sett
 
 ## What can I do with this?
 
-The following three things are currently supported:
+The following things are currently supported:
 
-* **[Twitch Hotkey Triggers](https://github.com/DenchiSoft/VTubeStudio/wiki/Twitch-Hotkey-Triggers):** Trigger your VTube Studio hotkeys using triggers such as chat commands, redeems or subscriptions. For example, you could have a redeem that loads a different model for 5 minutes and then automatically switches back. For details about this and how to set it up, check [this page](https://github.com/DenchiSoft/VTubeStudio/wiki/Twitch-Hotkey-Triggers).
-* **Emote Dropper:** Drop emotes posted in your Twitch chat onto your model (see below). This also supports **7TV**, **BTTV** and **FFZ** emotes.
-* **Twitch Chat Scroll:** Let your Twitch chat fly across the screen, behind or in front of your model (see below).
+1. **[Twitch Hotkey Triggers](https://github.com/DenchiSoft/VTubeStudio/wiki/Twitch-Hotkey-Triggers):** Trigger your VTube Studio hotkeys using triggers such as chat commands, redeems or subscriptions. For example, you could have a redeem that loads a different model for 5 minutes and then automatically switches back. For details about this and how to set it up, check [this page](https://github.com/DenchiSoft/VTubeStudio/wiki/Twitch-Hotkey-Triggers).
+2. **Emote Dropper:** Drop emotes posted in your Twitch chat onto your model (see below). This also supports **7TV**, **BTTV** and **FFZ** emotes.
+3. **Twitch Chat Scroll:** Let your Twitch chat fly across the screen, behind or in front of your model (see below).
 
 To configure any of these, make sure you're fully connected and logged into Twitch. Then, click the "Config" button and select the functionality you want to configure.
 
