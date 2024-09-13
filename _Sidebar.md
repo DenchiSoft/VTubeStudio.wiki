@@ -16,13 +16,13 @@ VTS Manual
 * [[Android vs. iPhone vs. Webcam]]
 * [[Getting Started]]
 * [[Hardware Requirements]]
-* [[Preparing your model for VTube Studio]]
-* [Where to get models?](https://github.com/ebikatsudon/VTubeStudio/wiki/Models/)
+* [[Loading your own Models]]
+* [Where to get models?](https://github.com/DenchiSoft/VTubeStudio/wiki/Models/)
 * [[Restore old VTS Versions]]
 
 ### [[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/usagi_icon_small_w.png|height=36px|width=30px]] Tutorials
 
-* [[Controlling multiple models with one device]]
+* [[Controlling multiple models with one Webcam or iPhone/Android device]]
 * [[Copy config between models]]
 * [[Loading your own Backgrounds]]
 * [[Recoloring Models and Items]]
@@ -32,42 +32,42 @@ VTS Manual
 * [[Starting as Admin]]
 * [[Starting without Steam]]
 * [[Streaming to Mac/PC]]
-* [[VNet Multiplayer Overview]]
-* [Steam Workshop](https://github.com/ebikatsudon/VTubeStudio/wiki/Workshop)
+* [[Multiplayer]]
+* [Steam Workshop](https://github.com/DenchiSoft/VTubeStudio/wiki/Workshop)
 * [[Taking/Sharing Screenshots]]
 
 ### [[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/usagi_icon_small_w.png|height=36px|width=30px]] Help & Troubleshooting
 
-* [VTS Troubleshooting](https://github.com/ebikatsudon/VTubeStudio/wiki/VTS-Troubleshooting)
+* [VTS Troubleshooting](https://github.com/DenchiSoft/VTubeStudio/wiki/VTS-Troubleshooting)
 * [[Live2D Cubism Editor Communication]]
 * [[Known Issues]]
-* [Frequently Asked Questions](https://github.com/ebikatsudon/VTubeStudio/wiki/FAQ)
+* [Frequently Asked Questions](https://github.com/DenchiSoft/VTubeStudio/wiki/FAQ)
 
 ### [[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/usagi_icon_small_w.png|height=36px|width=30px]] VTS Settings & Features
 
 * [[Add Special ArtMesh Functionality]]
 * [[Animations]]
 * [[Display Light Overlay]]
-* [Expressions ("Stickers"/"Emotes")](https://github.com/ebikatsudon/VTubeStudio/wiki/Expressions-(a.k.a.-Stickers-or-Emotes))
-* [Google Mediapipe Face Tracker](https://github.com/ebikatsudon/VTubeStudio/wiki/Mediapipe-Webcam-Tracker)
+* [Expressions ("Stickers"/"Emotes")](https://github.com/DenchiSoft/VTubeStudio/wiki/Expressions-(a.k.a.-Stickers-or-Emotes))
+* [Google Mediapipe Face Tracker](https://github.com/DenchiSoft/VTubeStudio/wiki/Mediapipe-Webcam-Tracker)
 * [[Hand-Tracking]]
 * [[Interaction between Animations, Tracking, Physics, etc.]]
-* [Item Scenes & Item Hotkeys](https://github.com/ebikatsudon/VTubeStudio/wiki/Item-Scenes-and-Item-Hotkeys)
+* [Item Scenes & Item Hotkeys](https://github.com/DenchiSoft/VTubeStudio/wiki/Item-Scenes-and-Item-Hotkeys)
 * [[Item System]]
 * [[Lipsync]]
 * [[Live2D-Items]]
-* [NVIDIA Broadcast Face Tracker](https://github.com/ebikatsudon/VTubeStudio/wiki/NVIDIA-Webcam-Tracker)
-* [Plugins (YouTube, Twitch, etc.)](https://github.com/ebikatsudon/VTubeStudio/wiki/Plugins)
+* [NVIDIA Broadcast Face Tracker](https://github.com/DenchiSoft/VTubeStudio/wiki/NVIDIA-Webcam-Tracker)
+* [Plugins (YouTube, Twitch, etc.)](https://github.com/DenchiSoft/VTubeStudio/wiki/Plugins)
 * [[Spout2 Background]]
 * [[Tobii Eye-Tracker]]
 * [[Twitch Interaction]]
 * [[Visual Effects]]
 * [[VNet Security]]
-* [[VTS Model File]]
+* [[VTube Studio Model File]]
 * [[VTS Model Settings]]
-* [[VTS Settings]]
+* [[VTube Studio Settings]]
 * [[Web-Items]]
-* [Web-Item Plugins](https://github.com/ebikatsudon/VTubeStudio/wiki/Web-Item-%E2%80%90-Item-UUID-Listener)
+* [Web-Item Plugins](https://github.com/DenchiSoft/VTubeStudio/wiki/Web-Item-%E2%80%90-Item-UUID-Listener)
 
 ### [[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/usagi_icon_small_w.png|height=36px|width=30px]] Misc.
 
