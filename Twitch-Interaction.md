@@ -6,6 +6,8 @@ This is mostly focused on fun, self-contained functionality you can play around 
 
 If you're looking for more complex Twitch integrations, please check out some of the the [VTube Studio plugins people have made for Twitch-integration](https://github.com/DenchiSoft/VTubeStudio/wiki/Plugins).
 
+If you want to trigger hotkeys via Twitch events (subs, follows, point redeems, chat commands, etc.) check out the page "[[Twitch Hotkey Triggers]]".
+
 ## How to use this?
 
 On the first settings tab, scroll all the way down and click "Connect Account". This will open a browser and ask you to authorize VTube Studio. If that does not work, check if you have any anti-virus/firewall software running that might be blocking VTube Studio.
