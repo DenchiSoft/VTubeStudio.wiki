@@ -47,6 +47,7 @@ VTS Manual
 - [[VTS Model Settings]]
 - [[VTube Studio Model File]]
 - [[Visual Effects]]
+- [[Twitch Hotkey Triggers]]
 - [[Spout2 Background]]
 - [Expressions ("Stickers"/"Emotes")](https://github.com/DenchiSoft/VTubeStudio/wiki/Expressions-(a.k.a.-Stickers-or-Emotes))
 - [[Animations]]
