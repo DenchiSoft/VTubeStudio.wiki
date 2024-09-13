@@ -47,6 +47,7 @@ VTS Manual
 - [[VTS Model Settings]]
 - [[VTube Studio Model File]]
 - [[Visual Effects]]
+- [[Twitch Interaction]]
 - [[Twitch Hotkey Triggers]]
 - [[Spout2 Background]]
 - [Expressions ("Stickers"/"Emotes")](https://github.com/DenchiSoft/VTubeStudio/wiki/Expressions-(a.k.a.-Stickers-or-Emotes))
@@ -63,7 +64,6 @@ VTS Manual
 - [[Add Special ArtMesh Functionality]]
 - [[Display Light Overlay]]
 - [[VNet Security]]
-- [[Twitch Interaction]]
 - [Plugins (YouTube, Twitch, etc.)](https://github.com/DenchiSoft/VTubeStudio/wiki/Plugins)
 - [[Web-Items]]
 - [Web-Item Plugins](https://github.com/DenchiSoft/VTubeStudio/wiki/Web-Item-%E2%80%90-Item-UUID-Listener)
