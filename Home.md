@@ -55,6 +55,10 @@ If you have a question, it may have already been answered in the [FAQ](https://g
 ## For Developers
 Want to create your own app that receives tracking data from VTube Studio? Check out [this page](https://github.com/DenchiSoft/VTubeStudioBlendshapeUDPReceiverTest) ❤️
 
+## Special Thanks
+
+Thanks to **ebikatsudon** for cleaning up some of the manual pages and writing the [Getting Started](https://github.com/DenchiSoft/VTubeStudio/wiki/Getting-Started) page!!
+
 ## Non-English versions of this manual
 
 **マニュアルの日本語訳 by 雨瀬 おるこ ([@Amase_Oruko](https://twitter.com/Amase_Oruko)):**  <br> 
