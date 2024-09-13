@@ -12,7 +12,7 @@ On the first settings tab, scroll all the way down and click "Connect Account". 
 
 [[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/twitch_connect_screen.png]]
 
-After you've authorized VTube Studio, your account should show up in the app with your profile picture. You can now connect/disconnect using the "Log in and activate" toggle. The authorization is valid for ~60 days and you will have to redo this step once the authorization expires (VTube Studio will warn you before that happens).
+After you've authorized VTube Studio, your account should show up in the app with your profile picture. You can now connect/disconnect using the "Log in and activate" toggle. The authorization is valid for ~60 days and you will have to redo this step once it expires (VTube Studio will warn you a few days before that happens).
 
 You can also revoke authorization from VTube Studio in your [Twitch account settings](https://www.twitch.tv/settings/connections) at any time.
 
