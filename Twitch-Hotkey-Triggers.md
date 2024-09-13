@@ -73,7 +73,11 @@ When the hotkey you set up Twitch Triggers for is a **"Load VTS Model"** hotkey 
 
 If you don't want that prompt/notification to be shown, turn on **"Hide model load dialog"** in the Twitch Trigger config for the hotkey.
 
-_Note:_ Keep in mind that the prompt will be invisible in OBS and won't show up on your stream [as long as you use transparent streaming, for example with Spout2 (recommended)](https://github.com/DenchiSoft/VTubeStudio/wiki/Recording-Streaming-with-OBS).
+[[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/hint_top.png]]
+[[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/bunny_point.png|alt="Important Point!!"|height=59px|width=189px]]<br/>
+Keep in mind that the prompt will be invisible in OBS and won't show up on your stream [as long as you use transparent streaming, for example with Spout2 (recommended)](https://github.com/DenchiSoft/VTubeStudio/wiki/Recording-Streaming-with-OBS).
+
+[[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/hint_bottom.png]]
 
 [[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/twitch_hotkey_trigger_ex_4.png]]
 
