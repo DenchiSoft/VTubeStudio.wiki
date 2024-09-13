@@ -1,5 +1,12 @@
 **Twitch Hotkey Triggers** make it easy to directly trigger VTube Studio hotkeys using Twitch redeems, chat commands or events such as new followers, giftsubs and more.
 
+Some random examples for stuff you can do with this:
+
+* Have a Twitch channel point redeem that changes your model automatically for 10 minutes.
+* Have chat commands that toggle expressions on your model. You could also restrict them so they can only be used by you or mods or channel VIPs, etc.
+* Automatically trigger a [Visual Effects Preset](https://github.com/DenchiSoft/VTubeStudio/wiki/Visual-Effects) for 10 seconds when a user donates 5 gift subs.
+* ...much more!!
+
 For more info on VTube Studio Twitch functionality in general, check out the [[Twitch Interaction]] page.
 
 If you want to use Twitch Hotkey Triggers, make sure VTube Studio is **connected to Twitch and fully logged in**. Also, make sure the feature is turned on.
