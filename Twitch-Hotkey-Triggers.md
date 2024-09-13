@@ -16,24 +16,38 @@ Keep in mind that a hotkey that has active Twitch triggers can still be triggere
 
 [[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/twitch_hotkey_trigger_ex_1.png]]
 
-On the config page, you can turn 
+On the Twitch Trigger config page for this hotkey, you can set it to active/inactive and set up the individual triggers. You can set up multiple triggers for one hotkey, so one hotkey could be activated by both bits and gift subs for example.
+
+The **"Test"** button on the top right lets you trigger the hotkey as if it was triggered by the configured Twitch event. This will actually activate the hotkey and trigger its cooldown (if you have configured one). The one exception to this are **"Load VTS Model"** hotkeys since those are blocked while this configuration window is open.
 
 [[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/twitch_hotkey_trigger_ex_2.png]]
 
 ## Supported Twitch Triggers
 
-* Giftsub
-* Bits
-* Redeem
-* Chat - restrict
-* Sub
-* Follow - repeat
-* Raid
-* Shoutout
-* Ad break start
+The following Twitch Triggers are currently supported:
 
+* **Gift subs** 
+  * Gift subs within the configured range will trigger the hotkey.
+* **Twitch Bits** 
+  * Used bits within the configured range will trigger the hotkey.
+* **Twitch Redeems** 
+  * Any user using the configured channel point redeem will trigger the hotkey.
+* **Chat Commands**  a restrict
+  * Any of the commands in the list (space-separated) will trigger the hotkey.
+  * You can restrict these chat commands to certain users, such as only you, VIPs, subscribers, mods, etc., or any combination of them.
+* **Subscriptions** 
+  * A user subscribing to you will trigger the hotkey.
+* **Follows**
+  * A user following you will trigger the hotkey.
+  * You can configure whether or not repeated following/unfollowing by one user will trigger the hotkey repeatedly.
+* **Raids** 
+  * Raids (of any size) will trigger the hotkey.
+* **Shoutouts** 
+  * Any user getting a shoutout on your channel will trigger the hotkey.
+* **Ad break start** 
+  * An ad break starting on your channel will trigger the hotkey.
 
-## Cooldowns
+## Hotkey Cooldown
 
 [[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/twitch_hotkey_trigger_ex_3.png]]
 
