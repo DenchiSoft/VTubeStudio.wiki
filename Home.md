@@ -6,7 +6,7 @@
 
 **VTube Studio** (also known as VTS) is an app that uses your smartphone or webcam to track your face and animate a [Live2D Cubism Model](https://www.live2d.com/en/) accordingly. The model can be shown directly on your phone, or the face-tracking data can be streamed over your local network to show the model on your PC.
 
-[[https://raw.githubusercontent.com/wiki/ebikatsudon/VTubeStudio/img/vts_basic_setup_new.png|alt="Basic VTS Setup"]]
+[[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/vts_basic_setup_new.png|alt="Basic VTS Setup"]]
 
 [[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/hint_top.png]]
 [[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/bunny_point.png|alt="Important Point!!"|height=59px|width=189px]]<br/>
@@ -16,7 +16,7 @@ In terms of tracking quality, **iOS \> Webcam \> Android**
 
 **NOTE: VTube Studio DOES NOT support 3D models (VRoid/VRM).**
 
-If you have a 3D model, VTube Studio ***WILL NOT*** be suitable for your needs. Consider using [VSeeFace](https://www.vseeface.icu/) for your tracking needs instead. You can use, however, use VTube Studio to control your 3D models in VSeeFace using high quality iOS tracking. [More info on that here.](https://github.com/ebikatsudon/VTubeStudio/wiki/Sending-data-to-VSeeFace/)
+If you have a 3D model, VTube Studio ***WILL NOT*** be suitable for your needs. Consider using [VSeeFace](https://www.vseeface.icu/) for your tracking needs instead. You can use, however, use VTube Studio to control your 3D models in VSeeFace using high quality iOS tracking. [More info on that here.](https://github.com/DenchiSoft/VTubeStudio/wiki/Sending-data-to-VSeeFace/)
 
 ## Where to Download
 
@@ -38,9 +38,9 @@ Thank you for trying VTube Studio!! :two_hearts:
 
 If you're new to VTube Studio, check out some of the resources below to get started:
 
-* [Hardware Requirements](https://github.com/ebikatsudon/VTubeStudio/wiki/Hardware-Requirements/)
+* [Hardware Requirements](https://github.com/DenchiSoft/VTubeStudio/wiki/Introduction-&-Requirements)
 * [Getting Started with VTube Studio](https://github.com/DenchiSoft/VTubeStudio/wiki/Getting-Started)
-* [Setting Up VTube Studio for VSeeFace](https://github.com/ebikatsudon/VTubeStudio/wiki/Sending-data-to-VSeeFace/)
+* [Setting Up VTube Studio for VSeeFace](https://github.com/DenchiSoft/VTubeStudio/wiki/Sending-data-to-VSeeFace/)
 * [Frequently Asked Questions](https://github.com/DenchiSoft/VTubeStudio/wiki/FAQ)
 
 ## Need Help?
