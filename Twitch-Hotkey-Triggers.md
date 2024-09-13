@@ -49,7 +49,19 @@ The following Twitch Triggers are currently supported:
 
 ## Hotkey Cooldown
 
+Generally, if Twitch Triggers are triggered multiple times, they will act like if you triggered the hotkey manually multiple times. So for example, an "Expression Hotkey" can be toggled on/off.
+
+However, in many cases, it may make sense to just allow the hotkey to be toggled ON and then automatically toggle it OFF after a fixed cooldown time. For example, you could have a redeem that toggles an [Item Scene](https://github.com/DenchiSoft/VTubeStudio/wiki/Item-Scenes-and-Item-Hotkeys) that puts a hat on your model. Then, after five minutes, the hat is automatically removed.
+
+You can do that by setting a "Cooldown". While the cooldown is going on, the hotkey can't be triggered via its Twitch Triggers. If you want the hotkey to be automatically reset after the cooldown, turn on the "Reset after cooldown" toggle.
+
+If you toggle the hotkey manually during the cooldown, the cooldown and auto-reset are cancelled immediately. Modifying the hotkey configuration or changing the model will also cancel ongoing cooldowns.
+
+When you have the Twitch Trigger config open and a cooldown is active, it will be shown at the bottom of the config. You can also cancel it there by clicking the cancel (**X**) icon.
+
 [[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/twitch_hotkey_trigger_ex_3.png]]
+
+When the hotkey you set up Twitch Triggers for is a "Load VTS Model" hotkey, 
 
 [[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/twitch_hotkey_trigger_ex_4.png]]
 
