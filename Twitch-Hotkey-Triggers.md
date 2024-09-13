@@ -61,10 +61,34 @@ When you have the Twitch Trigger config open and a cooldown is active, it will b
 
 [[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/twitch_hotkey_trigger_ex_3.png]]
 
-When the hotkey you set up Twitch Triggers for is a "Load VTS Model" hotkey, 
+When the hotkey you set up Twitch Triggers for is a **"Load VTS Model"** hotkey and you configure a cooldown with auto-reset, a notification will be shown in the top right that allows you to cancel the pending model load that which will switch back to the previous model.
+
+If you don't want that prompt/notification to be shown, turn on **"Hide model load dialog"** in the Twitch Trigger config for the hotkey.
 
 [[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/twitch_hotkey_trigger_ex_4.png]]
 
 ## Auto-reset
+
+You can set a cooldown for hotkeys of any type, but only the following hotkey types support **auto-resets after the cooldown**:
+
+* **Toggle Expression (.exp3)**
+  * After the cooldown is over, the Expression is automatically turned off again.
+  * Manually turning the expression on/off (by user or API) cancels the pending auto-reset.
+* **Move Model**
+  * After the cooldown is over, the model will get moved back to the position it was at when the hotkey was triggered by the Twitch Trigger.
+  * Manually moving the model during the cooldown (by user or API) cancels the pending auto-reset.
+* **Toggle Item Scene**
+  * After the cooldown is over, any remaining items from the [Item Scene](https://github.com/DenchiSoft/VTubeStudio/wiki/Item-Scenes-and-Item-Hotkeys) will get unloaded.
+* **Load Effect Preset**
+  * After the cooldown is over, the previous [VFX Preset](https://github.com/DenchiSoft/VTubeStudio/wiki/Visual-Effects) will be loaded again automatically.
+  * Manually changing the VFX values (by user or API) cancels the pending auto-reset.
+* **Change VTS Model**
+  * After the cooldown is over, the previous model (the one that triggered this hotkey) will get loaded again.
+  * Manually changing the model (by user or API) cancels the pending auto-reset.
+
+Additionally, loading a model will cancel all pending cooldowns and auto-resets for the model that is unloaded. Its pending auto-resets will immediately be executed, so no Item Scenes or Expressions triggered using Twitch Triggers will be active when the model is loaded again.
+
+
+
 
 
