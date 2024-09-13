@@ -5,59 +5,69 @@ VTS Manual
 - [[Home]]
 - [[Plugins]]
 
-### [[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/usagi_icon_small_w.png|height=36px|width=30px]] Help 
+### [[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/usagi_icon_small_w.png|height=36px|width=30px]] Contact
 - [Discord](https://discord.gg/VTubeStudio)
 - [Twitter](https://twitter.com/VTubeStudio)
 - [Website](https://denchisoft.com)
 - [Mail](mailto:denchi@denchisoft.com)
 
-### [[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/usagi_icon_small_w.png|height=36px|width=30px]] Documentation
-- [Introduction & Requirements](https://github.com/DenchiSoft/VTubeStudio/wiki/Introduction-&-Requirements)
-- [[Known Issues]]
-- [Where to get models?](https://github.com/DenchiSoft/VTubeStudio/wiki/Models)
+### [[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/usagi_icon_small_w.png|height=36px|width=30px]] Intro to VTube Studio
 - [[Android vs. iPhone vs. Webcam]]
 - [[Getting Started]]
-- [[Loading your own Models]]
+- [Introduction & Requirements](https://github.com/DenchiSoft/VTubeStudio/wiki/Introduction-&-Requirements)
+- [Preparing your model for VTube Studio](https://github.com/DenchiSoft/VTubeStudio/wiki/Loading-your-own-Models)
+- [Where to get models?](https://github.com/DenchiSoft/VTubeStudio/wiki/Models)
+- [[Restore old VTS Versions]]
+
+### [[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/usagi_icon_small_w.png|height=36px|width=30px]] Tutorials
+- [Controlling multiple models with one device](https://github.com/DenchiSoft/VTubeStudio/wiki/Controlling-multiple-models-with-one-Webcam-or-iPhone-Android-device)
+- [[Copy config between models]]
 - [[Loading your own Backgrounds]]
+- [[Recoloring Models and Items]]
+- [[Record Animations]]
+- [[Recording/Streaming with OBS]]
+- [[Sending data to VSeeFace]]
+- [[Starting as Admin]]
+- [[Starting without Steam]]
+- [[Streaming to Mac/PC]]
+- [VNet Multiplayer Overview](https://github.com/DenchiSoft/VTubeStudio/wiki/Multiplayer)
+- [Steam Workshop](https://github.com/DenchiSoft/VTubeStudio/wiki/Workshop)
+- [[Taking/Sharing Screenshots]]
+- [[Live2D Cubism Editor Communication]]
+
+### [[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/usagi_icon_small_w.png|height=36px|width=30px]] Help & Troubleshooting 
+- [Lag Troubleshooting](https://github.com/DenchiSoft/VTubeStudio/wiki/Lag-Troubleshooting)
+- [Connection Troubleshooting](https://github.com/DenchiSoft/VTubeStudio/wiki/Connection-Issues-&-Troubleshooting)
+- [Webcam Troubleshooting](https://github.com/DenchiSoft/VTubeStudio/wiki/Webcam-Troubleshooting)
+- [[Known Issues]]
+- [[FAQ]]
+
+### [[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/usagi_icon_small_w.png|height=36px|width=30px]] VTS Settings & Features
 - [[VTube Studio Settings]]
-- [[Display Light Overlay]]
+- [[VTS Model Settings]]
+- [[VTube Studio Model File]]
 - [[Visual Effects]]
 - [[Spout2 Background]]
-- [[VTS Model Settings]]
 - [Expressions ("Stickers"/"Emotes")](https://github.com/DenchiSoft/VTubeStudio/wiki/Expressions-(a.k.a.-Stickers-or-Emotes))
 - [[Animations]]
 - [[Interaction between Animations, Tracking, Physics, etc.]]
-- [[Streaming to Mac/PC]]
-- [[Recording/Streaming with OBS]]
-- [[Starting without Steam]]
-- [[Starting as Admin]]
-- [[Restore old VTS Versions]]
-- [NVIDIA Broadcast Face Tracker](https://github.com/DenchiSoft/VTubeStudio/wiki/NVIDIA-Webcam-Tracker)
 - [Google Mediapipe Face Tracker](https://github.com/DenchiSoft/VTubeStudio/wiki/Mediapipe-Webcam-Tracker)
+- [NVIDIA Broadcast Face Tracker](https://github.com/DenchiSoft/VTubeStudio/wiki/NVIDIA-Webcam-Tracker)
 - [[Tobii Eye-Tracker]]
 - [[Hand-Tracking]]
 - [[Lipsync]]
-- [[Controlling multiple models with one Webcam or iPhone/Android device]]
-- [Connection Issues & Troubleshooting](https://github.com/DenchiSoft/VTubeStudio/wiki/Connection-Issues-&-Troubleshooting)
-- [[Taking/Sharing Screenshots]]
 - [[Item System]]
 - [[Live2D-Items]]
-- [[Recoloring Models and Items]]
-- [[Record Animations]]
-- [[Multiplayer]]
+- [Item Scenes & Item Hotkeys](https://github.com/DenchiSoft/VTubeStudio/wiki/Item-Scenes-and-Item-Hotkeys)
+- [[Add Special ArtMesh Functionality]]
+- [[Display Light Overlay]]
 - [[VNet Security]]
 - [[Twitch Interaction]]
-- [[Add Special ArtMesh Functionality]]
-- [Item Scenes & Item Hotkeys](https://github.com/DenchiSoft/VTubeStudio/wiki/Item-Scenes-and-Item-Hotkeys)
 - [Plugins (YouTube, Twitch, etc.)](https://github.com/DenchiSoft/VTubeStudio/wiki/Plugins)
-- [[VTube Studio Model File]]
-- [[Copy config between models]]
-- [[Sending data to VSeeFace]]
-- [Steam Workshop](https://github.com/DenchiSoft/VTubeStudio/wiki/Workshop)
-- [How to fix lag issues](https://github.com/DenchiSoft/VTubeStudio/wiki/Lag-Troubleshooting)
-- [How to fix webcam issues](https://github.com/DenchiSoft/VTubeStudio/wiki/Webcam-Troubleshooting)
-- [[Live2D Cubism Editor Communication]]
-- [[FAQ]]
+- [[Web-Items]]
+- [Web-Item Plugins](https://github.com/DenchiSoft/VTubeStudio/wiki/Web-Item-%E2%80%90-Item-UUID-Listener)
+
+### [[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/usagi_icon_small_w.png|height=36px|width=30px]] Misc.
 - [[Privacy Policy, Licensing and Further Terms]]
 
 <br/>
