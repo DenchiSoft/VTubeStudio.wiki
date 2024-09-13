@@ -12,17 +12,17 @@ On the first settings tab, scroll all the way down and click "Connect Account". 
 
 [[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/twitch_connect_screen.png]]
 
-After you've authorized VTube Studio, your account should show up in the app with your profile picture. You can now connect/disconnect using the "Log in and activate" toggle. The authorization is valid for ~60 days and you will have to redo this step once the authorization expires (VTube Studio will warn you before that happens).
+After you've authorized VTube Studio, your account should show up in the app with your profile picture. You can now connect/disconnect using the "Log in and activate" toggle. The authorization is valid for ~60 days and you will have to redo this step once it expires (VTube Studio will warn you a few days before that happens).
 
 You can also revoke authorization from VTube Studio in your [Twitch account settings](https://www.twitch.tv/settings/connections) at any time.
 
 ## What can I do with this?
 
-The following three things are currently supported:
+The following things are currently supported:
 
-* **Twitch Triggers:** Trigger hotkeys using triggers such as chat commands, redeems or subscriptions. For example, you could have a redeem that loads a different model for 5 minutes and then automatically switches back.
-* **Emote Dropper:** Drop emotes posted in your Twitch chat onto your model (see below). This also supports **7TV**, **BTTV** and **FFZ** emotes.
-* **Twitch Chat Scroll:** Let your Twitch chat fly across the screen, behind or in front of your model (see below).
+1. **[Twitch Hotkey Triggers](https://github.com/DenchiSoft/VTubeStudio/wiki/Twitch-Hotkey-Triggers):** Trigger your VTube Studio hotkeys using triggers such as chat commands, redeems or subscriptions. For example, you could have a redeem that loads a different model for 5 minutes and then automatically switches back. For details about this and how to set it up, check [this page](https://github.com/DenchiSoft/VTubeStudio/wiki/Twitch-Hotkey-Triggers).
+2. **Emote Dropper:** Drop emotes posted in your Twitch chat onto your model (see below). This also supports **7TV**, **BTTV** and **FFZ** emotes.
+3. **Twitch Chat Scroll:** Let your Twitch chat fly across the screen, behind or in front of your model (see below).
 
 To configure any of these, make sure you're fully connected and logged into Twitch. Then, click the "Config" button and select the functionality you want to configure.
 
@@ -30,5 +30,5 @@ You can also turn Twitch features on/off easily with the press of a button using
 
 [[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/twitch_emote_drop_ex_1.png]]
 
-
+[[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/twitch_chat_scroll_ex_1.png]]
 
