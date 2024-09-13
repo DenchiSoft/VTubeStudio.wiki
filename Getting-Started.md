@@ -1,6 +1,6 @@
 This page will walk you through the menu options for VTube Studio and give a brief overview of how to import and set up your Live2D model for streaming.
 
-> **Note:** If you have a 3D model, this page DOES NOT contain information on how to set up VTube Studio to work with VSeeFace. For that, please refer to the page on "[Sending Data to VSeeFace.](https://github.com/ebikatsudon/VTubeStudio/wiki/Vtube-Studio-Settings)"
+> **Note:** If you have a 3D model, this page DOES NOT contain information on how to set up VTube Studio to work with VSeeFace. For that, please refer to the page on "[Sending Data to VSeeFace.](https://github.com/DenchiSoft/VTubeStudio/wiki/Vtube-Studio-Settings)"
 
 To jump to a specific section, click one of the links below:
 
@@ -22,8 +22,8 @@ On both the mobile and PC versions, once the app has started, you will see two p
 The main menus for the mobile app and PC versions of VTube Studio are very similar -- you can see the slight differences between both versions below (mobile on the left, PC on the right).
 
 <p float="left">
-  <img src="https://raw.githubusercontent.com/wiki/ebikatsudon/VTubeStudio/img/main_menu_key.png" width="290" />
-    <img src="https://raw.githubusercontent.com/wiki/ebikatsudon/VTubeStudio/img/main_menu_key_pc.png" width="290" /> 
+  <img src="https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/main_menu_key.png" width="290" />
+    <img src="https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/main_menu_key_pc.png" width="290" /> 
 </p>
 
 The table below describes what each menu option does. Some of the options have links to a separate wiki page where you can learn more about them.
@@ -33,17 +33,17 @@ The table below describes what each menu option does. Some of the options have l
 | Toggle Camera Preview | Turns the camera preview on/off | Mobile |
 | Calibrate Camera | Calibrates the camera _without_ showing the  camera preview | Mobile |
 | Change VTS Model | Opens the model selection bar | Both |
-| [Take Screenshot](https://github.com/ebikatsudon/VTubeStudio/wiki/Taking-Sharing-Screenshots) | Takes a screenshot directly in the app | Both |
+| [Take Screenshot](https://github.com/DenchiSoft/VTubeStudio/wiki/Taking-Sharing-Screenshots) | Takes a screenshot directly in the app | Both |
 | Change Background | Opens the background selector | Both |
-| [Items](https://github.com/ebikatsudon/VTubeStudio/wiki/Item-System) | Imports items into the scene | Both |
-| [Item Scenes](https://github.com/ebikatsudon/VTubeStudio/wiki/Item-Scenes-and-Item-Hotkeys) | Sets up a collection of items that can be toggled via hotkeys | Both |
-| [Web Item](https://github.com/ebikatsudon/VTubeStudio/wiki/Web-Items) | Adds an item directly into VTS through a Chromium web browser | PC |
+| [Items](https://github.com/DenchiSoft/VTubeStudio/wiki/Item-System) | Imports items into the scene | Both |
+| [Item Scenes](https://github.com/DenchiSoft/VTubeStudio/wiki/Item-Scenes-and-Item-Hotkeys) | Sets up a collection of items that can be toggled via hotkeys | Both |
+| [Web Item](https://github.com/DenchiSoft/VTubeStudio/wiki/Web-Items) | Adds an item directly into VTS through a Chromium web browser | PC |
 | Lock Model Position | Locks the model in place so it can't be moved while touching the screen; does NOT disable face tracking | Both |
 | Toggle Item Lock | Locks/unlocks all items in the scene | Both |
-| [Settings](https://github.com/ebikatsudon/VTubeStudio/wiki/Vtube-Studio-Settings) | Opens the Settings menu | Both |
-| [Steam Workshop](https://github.com/ebikatsudon/VTubeStudio/wiki/Workshop) | Opens the Steam Workshop menu | PC |
+| [Settings](https://github.com/DenchiSoft/VTubeStudio/wiki/Vtube-Studio-Settings) | Opens the Settings menu | Both |
+| [Steam Workshop](https://github.com/DenchiSoft/VTubeStudio/wiki/Workshop) | Opens the Steam Workshop menu | PC |
 | System Log | Opens the System Log | Both |
-| [VNet Settings*](https://github.com/ebikatsudon/VTubeStudio/wiki/VNet-Multiplayer-Overview) | Opens the VNet collab menu | PC |
+| [VNet Settings*](https://github.com/DenchiSoft/VTubeStudio/wiki/Multiplayer) | Opens the VNet collab menu | PC |
 | Collab Participants* | Opens the collab control screen | PC |
 
 > *In order to set up multiplayer collabs directly in VTS, you must first purchase the [VNet DLC](https://store.steampowered.com/app/2384550/VTube_Studio__VNet_Multiplayer_Collab/).
@@ -59,7 +59,7 @@ VTube Studio comes with a few example Live2D models for you to play around with.
 Of course, you can also load your own models into VTS! Pressing the "Change VTS Model" icon will bring up the model selection bar (see below).
 
 <p float="left">
-  <img src="https://raw.githubusercontent.com/wiki/ebikatsudon/VTubeStudio/img/model_selection_bar.PNG"/>
+  <img src="https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/model_selection_bar.PNG"/>
 </p>
 
 On the model selection bar, pressing the "Import your own Model" button will open a dialog with instructions on how to structure the file path for your models to import them. The file path will differ depending on what platform you're using:
@@ -68,13 +68,13 @@ On the model selection bar, pressing the "Import your own Model" button will ope
 
 In the PC version of VTS, you can also directly open the folder you'll be putting your models into by pressing the "Open folder" button in the dialog that comes up after pressing "Import your own Model."
 
-[[https://raw.githubusercontent.com/wiki/ebikatsudon/VTubeStudio/img/import_model_instructions.png]]
+[[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/import_model_instructions.png]]
 
 Alternatively, you can go to the `Settings` menu and navigate to `General Settings & External Connections` (first tab) -- under the "General Configuration" section, there will be a button titled "Open data folder." This button will open the `StreamingAssets` folder, which in turn contains the `Live2DModels folder` where you should put the folder containing all of your model's files.
 
 [[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/open_data_folder.png]]
 
-[[https://raw.githubusercontent.com/wiki/ebikatsudon/VTubeStudio/img/streaming_assets_folder.PNG]]
+[[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/streaming_assets_folder.PNG]]
 
 Your model folder should, at minimum, contain the following:
 * **model3.json** file (the model's index file)
@@ -82,13 +82,13 @@ Your model folder should, at minimum, contain the following:
 * **physics3.json** file (the model's physics file)
 * The model's **texture folder**, usually named `<model>.<resolution>`
 
-[[https://raw.githubusercontent.com/wiki/ebikatsudon/VTubeStudio/img/model_files.png]]
+[[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/model_files.png]]
 
-For more information on these files and what they do, refer to the section on [[Preparing your model for Vtube Studio]].
+For more information on these files and what they do, refer to the section on [Preparing your model for VTube Studio](https://github.com/DenchiSoft/VTubeStudio/wiki/Loading-your-own-Models).
 
 If you have Live2D animations or expressions for your model, those should also be placed directly in the folder or within a subfolder. Ideally you should also include a 512x512px image file (.png or .jpg) as the model's icon that will show up in the model selection bar.
 
-If VTube Studio is already running when you import your model, restart the program. Whenever VTS starts up it will automatically look for new Live2D models and create a VTube Studio Model (**\<Live2D-Model-Name\>.vtube.json**) file in the same folder. This file is human-readable and contains all information about your VTube Studio model setup. More info on the VTube Studio Model [here](https://github.com/ebikatsudon/VTubeStudio/wiki/Vtube-Studio-Model-File).
+If VTube Studio is already running when you import your model, restart the program. Whenever VTS starts up it will automatically look for new Live2D models and create a VTube Studio Model (**\<Live2D-Model-Name\>.vtube.json**) file in the same folder. This file is human-readable and contains all information about your VTube Studio model setup. More info on the VTube Studio Model [here](https://github.com/DenchiSoft/VTubeStudio/wiki/Vtube-Studio-Model-File).
 
 You should now be able to see your model in the model selection bar. If not, make sure all files are present and there are no errors in the logs.
 
@@ -116,7 +116,7 @@ When loading a new model into VTube Studio for the first time, you'll be asked t
 
 When running the Auto-Setup, VTube Studio will automatically look for default Live2D parameters in your model. VTube Studio will assume that you have used default Live2D parameter IDs and parameter names and set up your VTube Studio accordingly. You can learn more about the default IDs [on the Live2D website](https://docs.live2d.com/cubism-editor-manual/standard-parametor-list/?locale=en_us).
 
-If your model is not set up using the default IDs, you will have to set your model up manually. This is explained in detail in the wiki page on ["VTS Model Settings."](https://github.com/ebikatsudon/VTubeStudio/wiki/VTS-Model-Settings#vts-parameter-setup)
+If your model is not set up using the default IDs, you will have to set your model up manually. This is explained in detail in the wiki page on ["VTS Model Settings."](https://github.com/DenchiSoft/VTubeStudio/wiki/VTS-Model-Settings#vts-parameter-setup)
 
 Alternatively, you can copy the setup from another model in this menu, including the parameter setup, expressions, animations and more. For more info about that, refer to the wiki page on ["Copying config between models."](https://github.com/DenchiSoft/VTubeStudio/wiki/Copy-config-between-models)
 
