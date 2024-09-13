@@ -91,6 +91,9 @@ You can set a cooldown for hotkeys of any type, but only the following hotkey ty
 * **Load Effect Preset**
   * After the cooldown is over, the previous [VFX Preset](https://github.com/DenchiSoft/VTubeStudio/wiki/Visual-Effects) will be loaded again automatically.
   * Manually changing the VFX values (by user or API) cancels the pending auto-reset.
+* **Toggle Twitch Feature**
+  * After the cooldown is over, the selected Twitch feature is turned off again. For example, this could be used to let users donate to turn on the Twitch Emote Dropper for a certain amount of time.
+  * Manually toggling the selected feature cancels the pending auto-reset.
 * **Change VTS Model**
   * After the cooldown is over, the previous model (the one that triggered this hotkey) will get loaded again.
   * Manually changing the model (by user or API) cancels the pending auto-reset.
