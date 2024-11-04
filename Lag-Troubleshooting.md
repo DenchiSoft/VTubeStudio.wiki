@@ -74,6 +74,17 @@ Make sure whatever game you're playing together with VTube Studio doesn't have t
 
 For some reason, sometimes the FPS value set in VTube Studio is ignored, causing it to run uncapped. You can set a fixed FPS value in your GPU driver. If you have a NVIDIA GPU, right-click on your desktop and click on `Nvidia Control Panel` from the menu. From there, you can set a fixed FPS limit for applications (please use Google to find out how).
 
+
+## Check VTS "Power Management Mode" and rendering GPU
+
+This maybe especially important when running VTS on laptops. Power settings may not be available for non-laptop GPUs.
+
+Open the `Nvidia Control Panel`, go to `Manage 3D settings`, click the `Program Settings` tab and select `VTube Studio.exe`. Then, select `Prefer maximum performance`.
+
+Also, check the `OpenGL rendering GPU` setting. You can select which GPU VTube Studio runs on. Some laptops have an integrated GPU and a dedicated GPU and you may want to make sure VTS is running on the dedicated one.
+
+[[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/nvidia_control_panel_1.png]]
+
 ## Turn off "Hardware Accelerated GPU Scheduling"
 
 HAGS can cause issues when running a game and VTube Studio at the same time. Check Google (or for example [this page](https://www.tenforums.com/tutorials/150440-turn-off-hardware-accelerated-gpu-scheduling-windows-10-a.html)) for info on how to do that.
