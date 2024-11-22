@@ -39,6 +39,7 @@ VTS Manual
 - [Lag Troubleshooting](https://github.com/DenchiSoft/VTubeStudio/wiki/Lag-Troubleshooting)
 - [Connection Troubleshooting](https://github.com/DenchiSoft/VTubeStudio/wiki/Connection-Issues-&-Troubleshooting)
 - [Webcam Troubleshooting](https://github.com/DenchiSoft/VTubeStudio/wiki/Webcam-Troubleshooting)
+- [Crash Troubleshooting](https://github.com/DenchiSoft/VTubeStudio/wiki/VTS-Crash-Issue-0xC0000005)
 - [[Known Issues]]
 - [[FAQ]]
 
