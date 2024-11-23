@@ -1,7 +1,7 @@
 ## Beta Notice
 
 ⚠️  **CURRENTLY ONLY AVAILABLE ON OPEN BETA BRANCH** ⚠️  
-⚠️  **Steam beta branch name: `vts_public_beta`  Password: `painpeko1234`** ⚠️  
+⚠️  **Steam beta branch name: `vts_public_beta` --- No password required.** ⚠️  
 
 ## General Info
 
