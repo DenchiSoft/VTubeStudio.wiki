@@ -1,8 +1,3 @@
-## Beta Notice
-
-⚠️  **CURRENTLY ONLY AVAILABLE ON OPEN BETA BRANCH** ⚠️  
-⚠️  **Steam beta branch name: `vts_public_beta` --- No password required.** ⚠️  
-
 ## General Info
 
 **Twitch Hotkey Triggers** make it easy to directly trigger VTube Studio hotkeys using Twitch redeems, chat commands or events such as new followers, giftsubs and more.
