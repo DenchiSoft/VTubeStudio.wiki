@@ -38,6 +38,11 @@ However, sometimes there is no more information. In that case, a hardware issue 
 
 * Make sure your GPU driver is up-to-date.
 * Make sure your Windows version is up-to-date.
+* Run a memory checker tool like this one:
+  * MemTest64: https://www.techpowerup.com/memtest64/
+  * If this tool finds errors, your RAM is either faulty or has bad timing settings in the BIOS.
+  * You can try fixing that by turning off XMP/EXPO if you have it: [Turn off XMP](https://www.quora.com/What-is-XMP-on-a-PC-motherboard-and-how-do-you-disable-it).
+  * You can also try reducing your RAM frequency slightly in your BIOS and see if that fixes the memory errors.
 * Monitor your GPU/CPU temperature while VTS is running. Is it getting suspiciously high? If so, you might wanna check your CPU/GPU cooling.
 * Restart your PC.
 * Make sure you have other apps running. Especially apps like "game boosters" (MSI AfterBurner, BullGuard, etc.) or 3rd party antivirus apps (Avast, etc.) because those apps may mess with VTube Studio in some way. If this fixes the issue, try finding out which app specifically caused it. If you are using 3rd party antivirus apps, try disabling them temporarily.
@@ -47,7 +52,7 @@ However, sometimes there is no more information. In that case, a hardware issue 
 * Download and install the latest [Visual C++ Redistributable](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist).
 * Turn off the Steam overlay and try starting VTube Studio without Steam [like this](https://github.com/DenchiSoft/VTubeStudio/wiki/Starting-without-Steam).
 * If you have multiple RAM sticks, take them all out and try running your PC with only one of them. If the issue happens with one specific RAM stick, that stick may be faulty.
-* Update your BIOS (UEFI). An old BIOS version is the most likely culprit for random crashes.
+* Update your BIOS (UEFI). An old BIOS version is a likely culprit for random crashes.
 * In your BIOS settings, try the following:
   * Check your RAM frequency and lower it. For example, if your RAM is set to 3600 MHz, try setting it to 2133 MHz.
   * [Turn off XMP](https://www.quora.com/What-is-XMP-on-a-PC-motherboard-and-how-do-you-disable-it).
