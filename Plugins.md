@@ -77,6 +77,9 @@ Image
 * **[Nyarupad VTS](https://maruseu.itch.io/nyarupad-vts)**
   * By Maruseu (@nyaruseu)
   * Simple and lightweight gamepad plugin for VTube Studio! Adds custom input parameters so its possible to rig game controllers directly to your Live2D model.
+* **[VTS Image Gacha](https://no-name-paladin.itch.io/vtube-studio-image-gacha)**
+  * By No_Name_Paladin (@No_Name_Paladin)
+  * A simple plugin that lets Twitch chat randomly pin images to your model in VTS using Twitch redeems
 
 ## How to use plugins?
 
