@@ -2,6 +2,8 @@
 
 For information about **Live2D-Items** in VTube Studio, check out [this other page](https://github.com/DenchiSoft/VTubeStudio/wiki/Live2D-Items).
 
+For information about how to pin items **between Live2D model layers** in VTube Studio, check out [this page](https://github.com/DenchiSoft/VTubeStudio/wiki/Between-Layer-Item-Pinning).
+
 ## Loading Items into the Scene
 
 You can import your own props ("items" or "assets") directly into the scene and even attach them to your Live2D model.
