@@ -61,6 +61,7 @@ VTS Manual
 - [[Lipsync]]
 - [[Item System]]
 - [[Live2D-Items]]
+- [Between-Layer Item Pinning](https://github.com/DenchiSoft/VTubeStudio/wiki/Between-Layer-Item-Pinning)
 - [Item Scenes & Item Hotkeys](https://github.com/DenchiSoft/VTubeStudio/wiki/Item-Scenes-and-Item-Hotkeys)
 - [[Add Special ArtMesh Functionality]]
 - [[Display Light Overlay]]
