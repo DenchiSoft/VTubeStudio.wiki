@@ -12,7 +12,7 @@ First, make sure you have a Live2D model loaded. Then, load any Item. This works
 
 From there, you can select a layer within the loaded Live2D model by its order within the model. The Item will be placed BELOW that layer within your model. The actual "item order" of the Item in relation to other items in the scene will be ignored when this is active.
 
-If you activate `"Only pin to layers below Item"`, the Item will no longer be pin to any Live2D model layers above the item, so you can easily pin it to the layer it appears to be in within the model.
+If you activate `"Only pin to layers below Item"`, the Item will no longer be pin to any Live2D model layers above the item, so you can easily pin it to the layer it appears to be on within the model.
 
 ## What if I switch my model? Does this handle different Live2D models?
 
