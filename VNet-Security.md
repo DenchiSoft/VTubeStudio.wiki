@@ -1,7 +1,7 @@
 # How safe is VNet?
 
 
-> :warning: If you're a security researcher and have found any vulnerabilities, please contact me at **support at denchisoft dot com** ⚠️ Bug bounties of up to $1,000 US are available specifically for vulnerabilities that would let attackers steal unencrypted model files without knowing the session password or being invited to the session, just by knowing the participant's IP addresses and/or Steam IDs. ⚠️ 
+> :warning: If you're a security researcher and have found any vulnerabilities, please contact me at **support at denchisoft dot com** ⚠️ Bug bounties of up to $1,000 US are available specifically for **responsible private disclosure** of vulnerabilities that would let attackers steal unencrypted model files without knowing the session password or being invited to the session, just by knowing the participant's IP addresses and/or Steam IDs. ⚠️ 
 
 
 > :warning: This article is available in Chinese as well: https://jiaoma.tw/2023/10/vnet-security/  ❤️ Thanks to **dd-han** for the translation!!
