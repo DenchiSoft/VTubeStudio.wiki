@@ -46,7 +46,7 @@ Image
 * **[VTChaos](https://github.com/Raelice/VTchaos)**
   * By Raelice
   * A YouTube/Twitch chat bot that sends commands to VTube Studio when someone uses certain commands in chat.
-* **[VTube Studio Stream Deck Plugin](https://apps.elgato.com/search?s=vtube) (download via official Stream Deck app store)**
+* **[VTube Studio Stream Deck Plugin](https://marketplace.elgato.com/product/vtube-studio-0ba9f87f-d5ec-44ca-98ac-6b95e6e477d36) (download via official Stream Deck app store)**
   * By Cazzar
   * Access all VTube Studio functionality directly using your Stream Deck, including triggering hotkeys and changing models.
 * **[TP_VTS - Touch Portal Integration for VTube Studio](https://wiccy.itch.io/tp-vts)**
