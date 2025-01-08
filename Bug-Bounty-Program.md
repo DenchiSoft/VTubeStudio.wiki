@@ -1,5 +1,5 @@
 ## Vulnerability Disclosure: General Information
-
+ 
 Thank You for helping to keep VTube Studio safe 😄 
 
 VTube Studio is built with user-safety as the central focus. However, various parts of VTube Studio are exposed to the local network and internet, so there is definitely a significant risk of malicious actors trying to break into your PC via potential security vulnerabilities in VTS to steal your personal data or models.
@@ -11,6 +11,8 @@ For information about how VNet secures user data, please refer to this: https://
 All reports should be sent only to `support at denchisoft dot com`. To keep the process organized, please do not use any other channels.
 
 Please feel free to report anything you think may be relevant. However, there are specific things I am especially interested in and things I consider irrelevant.
+
+[[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/magnifier_animal_usagi.png|alt="Got any bugs?"]]
 
 ### Very interested in:
  - Anything related to RCE, meaning you are able to execute arbitrary code on a PC running VTS through sending specially crafted packets to it over the network, including:
@@ -24,7 +26,8 @@ Please feel free to report anything you think may be relevant. However, there ar
  - Accessing VNet server admin controls.
 
 ### Moderately interested in:
- - Being able to list files on the VNet servers. Those files are encrypted, but attackers still shouldn't be able to just list them.
+ - Being able to list files on the VNet servers. Those files are encrypted, but attackers still shouldn't be able to just get a list of all of them.
+ - Being able to "guess" VNet file URLs for collabs you aren't invited to and/or do not have the password. 
  - Exploits that gain access to the VTube Studio website admin panel.
  - Exploits that gain access to VTube Studio social media or Discord/Steam/email accounts.
  - Exploits that target the Live2D Cubism Core library, used for loading Live2D models. Please [report those directly to Live2D Inc.](https://www.live2d.jp/eng/contact/) and remember to get permission from Live2D Inc. first if you plan to analyze their software as it may be prohibited by their EULA.
@@ -37,34 +40,37 @@ Please feel free to report anything you think may be relevant. However, there ar
 
 Please feel free to still report these if you think they are relevant, but I likely won't take any action.
 
-Please exploit the vulnerability first before contacting me about them. On your own systems and with your own model files of course. Do not under any circumstances try to exploit any vulnerabilities on any other VTube Studio users.
+Please exploit your vulnerabilities first before contacting me about them, as long as they do not cause harm to VTube Studio or any 3rd party, on your own systems and with your own model files of course. Do not under any circumstances try to exploit any vulnerabilities on any other VTube Studio users unrelated to you.
 
 
 ## Bug Bounties
 
-Bug bounties are available for vulnerabilities that have a high impact on VTS users, particularly those listed under "Very interested in". Bounties of **up to $1000 USD** are available (depending on the severity) for exploits in this category if a step-by-step walkthrough is provided, including a working Proof of Concept (PoC). Smaller bounties will be paid for vulnerabilities listed under the "Moderately interested in" category.
+Bug bounties are available for vulnerabilities that have a high impact on VTS users, particularly those listed under "Very interested in". Bounties of **up to $1000 USD** are available (depending on the severity) for exploits in this category if a step-by-step walkthrough is provided, including a working Proof of Concept (PoC). Smaller bounties (**up to $500 USD**) will be paid for vulnerabilities listed under the "Moderately interested in" category.
 
 ### To be eligible:
+ - Vulnerabilities must not already be public.
  - Reports must include a detailed explanation of the impact and exploitability of the vulnerability.
  - PoCs should demonstrate the vulnerability clearly, detailing steps, tools, payloads, and expected vs. actual results.
+ - Videos showing the process are also welcome.
  - Theoretical vulnerabilities or simple crashes do not qualify for bounties. Exploitability must be shown for RCEs.
  - Testing must be performed on your own systems and files.
- - Please exploit first before contacting me, but under no circumstances 
 
-Bounties are awarded on a first-come, first-served basis. The timestamp of the email will determine the first reporter. Subsequent duplicate reports will not be eligible for rewards unless they include significant new information, at which point partial bounties may be awarded at our discretion.
+Bounties are awarded on a first-come, first-served basis. The timestamp of the email will determine the first reporter. Subsequent duplicate reports will not be eligible for rewards unless they include significant new information, at which point partial bounties may be awarded at my discretion.
 
 Payments will be processed within 14 days of validating the vulnerability and can be made via PayPal, SEPA, or SWIFT.
 
 Profiting from vulnerabilities in VTube Studio in any way other than bug bounty rewards is strictly prohibited.
 
+
+
 ## How to report vulnerabilities
- - All reports should be sent to `support at denchisoft dot com`. To ensure a smooth and clear process, please do not contact me about vulnerabilities in any other way.
- - With your initial report email, please send ALL relevant information.
- - After the report has been received, I will address it in reasonable time. Please allow up to 14 days.
- - As soon as I read it, I will contact you via email to confirm receipt of the report.
- - Once I have analyzed the provided information and confirmed the validity of the vulnerability, I will contact you again with a detailed schedule for the planned fix. I will then wait for your confirmation.
- - At that point, I will also pay out any potential bug bounties (via PayPal or SWIFT/SEPA).
- - If a bug bounty was paid, the details of the vulnerability will not be disclosed publicly, unless there were indications of it being exploited in the wild already. If you received a payment, you may of course publicize this fact, but you will not disclose any details about the nature of the fixed vulnerability. You will of course receive official credits for the fixed vulnerability in the VTS changelog.
- - If the vulnerability is not eligible for a bug bounty but I still plan to fix it, you may publicize the vulnerability after it has been fixed based on the timeline I provided you. You will of course also receive official credits for the fixed vulnerability in the VTS changelog.
- - If I do not plan to fix the vulnerability, you may disclose it publicly at your own discretion. I will provide a statement explaining my decision and request that it be included at the beginning of your disclosure document.
+1. All reports should be sent to `support at denchisoft dot com`. To ensure a smooth and clear process, please do not contact me about vulnerabilities in any other way.
+2. With your initial report email, please send ALL relevant information.
+3. After the report has been received, I will address it in reasonable time. Please allow up to 14 days for the first response.
+4. As soon as I have read it, I will contact you via email to confirm receipt of the report.
+5. Once I have analyzed the provided information and confirmed the validity of the vulnerability, I will contact you again with a detailed schedule for the planned fix. I will then wait for your confirmation.
+6. At that point, I will also pay out any potential bug bounties (via PayPal or SWIFT/SEPA).
+7. If a bug bounty was paid, the details of the vulnerability will not be disclosed publicly by you, unless you receive written permission to do so. If you received a payment, you may of course publicize this fact, but you will not disclose any details about the nature of the fixed vulnerability. You will of course also receive official credits for the fixed vulnerability in the VTS changelog like this: `Fixed vulnerability reported by <YOUR-NAME> that allowed attackers to <WHAT-WAS-POSSIBLE>`.
+8. If the vulnerability is not eligible for a bug bounty but I still plan to fix it, you may publicize the vulnerability after it has been fixed based on the timeline I provided you. You will of course also receive official credits for the fixed vulnerability in the VTS changelog.
+9. If I do not plan to fix the vulnerability, you may disclose it publicly at your own discretion. I will provide a statement explaining my decision and request that it be included at the beginning of your disclosure document.
 
