@@ -72,6 +72,7 @@ VTS Manual
 
 ### [[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/usagi_icon_small_w.png|height=36px|width=30px]] Misc.
 - [[Privacy Policy, Licensing and Further Terms]]
+- [Bug Bounties](https://github.com/DenchiSoft/VTubeStudio/wiki/Bug-Bounty-Program)
 
 <br/>
 
