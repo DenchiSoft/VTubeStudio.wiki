@@ -12,6 +12,10 @@ All reports should be sent only to `support at denchisoft dot com`. To keep the 
 
 Please feel free to report anything you think may be relevant. However, there are specific things I am especially interested in and things I consider irrelevant.
 
+### Disclaimer
+
+Redistribution of VTube Studio assets and code (in text form or binary form) is strictly prohibited. This includes offering tools to modify the VTube Studio source code.
+
 [[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/magnifier_animal_usagi.png|alt="Got any bugs?"]]
 
 ### Very interested in:
