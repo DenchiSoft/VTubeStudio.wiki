@@ -57,9 +57,19 @@ Once the tracker has initialized and tracking has started, you can click the gra
 
 # Finetuning and Calibration
 
-You can finetune how individual blendshapes are handled by the tracker.
+You can finetune how individual blendshapes are handled by the tracker. This is only recommended for advanced users.
 
 [[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/nvidia_tracker_finetuning.png]]
+
+Finetuning allows you to set a function that the tracker applies to the blendshape value by modifying the `Offset`, `Scale` and `Exponent` parameters. These parameters determine how the actual blendshape value will be calculated. However, you cannot directly use those blendshapes in VTube Studio: VTS uses its own code to calculate tracking parameters based on those blendshapes.
+
+Dragging the sliders will show the graph that is currently used to calculate the blendshape. The X-axis shows the input value and the Y-axis shows the output value. You will also directly see the effects of your changes in the 3D face tracking preview window.
+
+* `Offset`: [Automatically set by calibration] Defines the zero-point of the blend-shape. For example, if this is `0.5`, the blendshape output will stay at `0` until the input has reached `0.5`.
+* `Scale`: [Automatically set by calibration] Defines the steepness after the offset. The calibration process calculates this so the slope starts at the offset and perfectly reaches `X=1`/`Y=1`.
+* `Exponent`: Sets the curvature of the graph. This can be manually finetuned to get the blendshape response you want.
+
+The actual function used for this is `1 - max(0, 1-max(x - OFFSET, 0) * SCALE)^EXPONENT`. You can take a look at it [here](https://www.desmos.com/calculator/a1hkhsp5ri).
 
 # FAQ
 
