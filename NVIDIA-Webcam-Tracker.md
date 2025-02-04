@@ -69,7 +69,7 @@ Dragging the sliders will show the graph that is currently used to calculate the
 * `Scale`: **[Automatically set by calibration]** Defines the steepness after the offset. The calibration process calculates this so the slope starts at the offset and perfectly reaches `X=1`/`Y=1`.
 * `Exponent`: Sets the curvature of the graph. This can be manually finetuned to get the blendshape response you want.
 
-The actual function used for this is `1 - max(0, 1-max(x - OFFSET, 0) * SCALE)^EXPONENT`. You can take a look at it [here](https://www.desmos.com/calculator/a1hkhsp5ri).
+The actual function used for this is `1 - max(0, 1 - max(x - OFFSET, 0) * SCALE) ^ EXPONENT`. You can take a look at it [here](https://www.desmos.com/calculator/a1hkhsp5ri).
 
 # FAQ
 
