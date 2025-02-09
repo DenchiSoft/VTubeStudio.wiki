@@ -19,9 +19,6 @@ _Please reach out on [Discord](https://discord.gg/VTubeStudio) if you want your 
 
 For info on how to use those plugins, please check out the linked plugin websites. **Important: These plugins are UNOFFICIAL and are not developed by DenchiSoft. Please only use plugins you trust!!**
 
-* **[Cheers Bot](https://cheers.hawk.bar/)**
-  * By HawkBar
-  * Trigger hotkeys, model changes and more based on Twitch stream events (donations, etc.)
 * **[VTS P.O.G](https://eruben.itch.io/vts-pog/)**
   * By Eruben
   * Easily add chat/bit/sub triggered TTS messages to your Twitch-streams and have your models (for example a mascot model) read them.
