@@ -1,6 +1,6 @@
 ### ⚠️ THIS IS A BETA FEATURE, THERE MAY BE BUGS ⚠️ 
 
-Please note that while you can already use this feature, it is **still in development and may be unstable/unfinished**. It's fine to play around with it for now, but it's missing a lot of functionality and polish, such as syncing within-model item position via [VNet](https://github.com/DenchiSoft/VTubeStudio/wiki/Multiplayer) or more detailed pinning controls. This will be added with the full release in early 2025.
+Please note that while you can already use this feature, it is **still in development and may be unstable/unfinished**. It's fine to play around with it for now, but it's missing a lot of functionality and polish, such as syncing within-model item position via [VNet](https://github.com/DenchiSoft/VTubeStudio/wiki/Multiplayer) or more detailed pinning controls. This will be added with the full release in early June 2025.
 
 Item scenes made with the beta feature _should_ be compatible with the full feature when it comes out, but I can't guarantee it 100%.
 
