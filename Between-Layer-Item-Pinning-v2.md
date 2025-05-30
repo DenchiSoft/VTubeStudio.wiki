@@ -15,7 +15,7 @@ Alternatively, open the "loaded items list" menu using this button and select yo
 
 This menu should appear:
 
-[[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/between_layer_pinning_2.png]]
+[[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/between_layer_pinning_2.jpg]]
 
 From this menu, you can configure various options for the item. To put the item between the model layers, turn on "Put item in model" and select the layer you want to put the item on. The item will be inserted **above** the selected layer. The actual "item order" of the item in relation to other items in the scene will be ignored when this is active.
 
