@@ -45,7 +45,7 @@ Live2D items can also be pinned between model layers, just like regular items.
 
 However, there are more options for Live2D items and the item config menu looks a bit different:
 
-**TODO: IMAGE, all options for Live2D items**
+[[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/between_item_pin_live2d_full.jpg]]
 
 Live2D items can be **split** in two parts, front and back, by selecting a layer ID to split the item at. Then, the **front** and **back** part can be inserted into the model separately. For example, you could set the **front part to always be in front of the model** and the **back part to always be behind the model**.
 
