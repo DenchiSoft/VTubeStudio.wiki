@@ -11,7 +11,7 @@ VTube Studio lets you put [items](https://github.com/DenchiSoft/VTubeStudio/wiki
 
 Alternatively, open the "loaded items list" menu using this button and select your item:
 
-**TODO: IMAGE, button and list of items in scene**
+[[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/between_layer_pinning_2.png]]
 
 This menu should appear:
 
