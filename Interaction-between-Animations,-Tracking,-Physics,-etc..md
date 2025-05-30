@@ -19,3 +19,19 @@ Once the one-time animation ends, control will be passed back to the active valu
 Specifically, this means that the face tracking would now control ParamA if ParamA is set as an output parameter in your VTS model config. If not, ParamA will now be controlled by the idle animation. Or, if the idle animation also does not contain ParamA, it will be set to its default value, which every Live2D parameter has.
 
 When control of a Live2D parameter is passed between value-providers, it is always faded smoothly and not just set instantly to prevent any ugly jumps.
+
+## Expression Parameter Modes (Add/Mult handling)
+
+Each parameter in an expression has a "mode". The following modes are supported:
+* **Overwrite:** Default mode. Just sets the parameter to the set value.
+* **Add:** Adds the set value to the parameter.
+* **Overwrite:** Multiplies the parameter with the set value.
+
+Add/Overwrite is calculated and applied **after everything else** and stack. For example:
+* If you have two expressions that apply a `0.5` multiplier to the Live2D parameter `ParamA`, the final multiplier will be `0.25` for this parameter.
+* If after applying tracking, animations, etc. the Live2D parameter `ParamA` has a value of 10 and there is a multiplier set for it to `0.5` using an expression, the final value will be 5.
+
+**Note:** For a given parameter, all multiplications are applied first, after that all additions are applied.
+
+For more information on alternative expression modes and how to set up expressions, see the page ["Expressions"](https://github.com/DenchiSoft/VTubeStudio/wiki/Expressions-(a.k.a.-Stickers-or-Emotes)).
+
