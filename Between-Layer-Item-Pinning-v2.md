@@ -11,11 +11,11 @@ VTube Studio lets you put [items](https://github.com/DenchiSoft/VTubeStudio/wiki
 
 Alternatively, open the "loaded items list" menu using this button and select your item:
 
-[[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/between_layer_pinning_2.png]]
+[[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/between_item_pin_open.jpg]]
 
 This menu should appear:
 
-**TODO: IMAGE, normal item (non-live2D) in menu**
+[[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/between_layer_pinning_2.png]]
 
 From this menu, you can configure various options for the item. To put the item between the model layers, turn on "Put item in model" and select the layer you want to put the item on. The item will be inserted **above** the selected layer. The actual "item order" of the item in relation to other items in the scene will be ignored when this is active.
 
