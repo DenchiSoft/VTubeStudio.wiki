@@ -27,7 +27,7 @@ Each parameter in an expression has a "mode". The following modes are supported:
 * **Add:** Adds the set value to the parameter.
 * **Overwrite:** Multiplies the parameter with the set value.
 
-Add/Overwrite is calculated and applied **after everything else** and stack. For example:
+The Add/Multiply stack for a given parameter is calculated and applied **after everything else**. For example:
 * If you have two expressions that apply a `0.5` multiplier to the Live2D parameter `ParamA`, the final multiplier will be `0.25` for this parameter.
 * If after applying tracking, animations, etc. the Live2D parameter `ParamA` has a value of 10 and there is a multiplier set for it to `0.5` using an expression, the final value will be 5.
 
