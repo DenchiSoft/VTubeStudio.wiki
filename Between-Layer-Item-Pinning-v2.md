@@ -68,7 +68,7 @@ From the item config menu, you can also customize how pinning works for this ite
 * **Only pin to specific layer:** Item will only be able to pin to the single layer specified here.
 * **Show pin notifications:** If this is on, notifications will be shown whenever you pin/unpin an item with the name of the layer the item is pinned to. This can be helpful if your item is pinning to the wrong layer: Find out which layer it is and turn off pinning for that layer (can be done in [Model ArtMesh Customization Settings](https://github.com/DenchiSoft/VTubeStudio/wiki/Add-Special-ArtMesh-Functionality)).
 
-**TODO: IMAGE, pin notification (or gif)**
+<img src="https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/pin_notification_messages_1.gif" width="580" /> 
 
 ## Other Miscellaneous Settings
 
