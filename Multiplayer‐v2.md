@@ -37,7 +37,7 @@ There are two new buttons in the main menu:
 In the `collab setup screen`, you can choose if you want to host or join a session. Then, choose a nickname. This will be used to identify you during the session and will be shown instead of your Steam name or Steam ID since many people may want to keep those private.
 
 Make sure you put in the correct password and all people on the collab use the same version of VTube Studio. Then, to host/join:
-* If you are HOSTING a collab, you can select up to 3 Steam friends to add to the collab. ---> Then press `Host` button.
+* If you are HOSTING a collab, you can select up to 5 Steam friends to add to the collab. ---> Then press `Host` button.
 * If you are JOINING a collab, you have to select the Steam friend who is hosting the collab you want to join.  ---> Then press `Join` button.
 
 You can also select a `File Server Region`. This determines which VNet server your files will be uploaded to. Choose the nearest region to you so your models/items upload as fast as possible.
@@ -49,9 +49,9 @@ The person with the best internet connection (upload/download speed) should host
 [[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/hint_bottom.png]]
 
 
-In the top right, you can access the general collab settings. This lets you disallow sharing dragged-in items, for example (as a security measure).
+In the top right, you can access the general collab settings. This lets you disallow sharing dragged-in items, for example (as a security measure). Other settings are also available there, such as limiting upload/download bandwidth for VTS file sharing.
 
-[[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/vnet/vnet_basic_setup.png]]
+[[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/vnet/vnet_basic_setup_2.png]]
 
 You will then be shown a list of all other clients in the collab and can decide whether or not you want to join.
 
@@ -64,6 +64,21 @@ This screen will show the ping for all joined clients and whether or not they're
 When people join, their models/items will spawn in automatically and vanish when they leave.
 
 [[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/vnet/vnet_main_scene.png]]
+
+## Can I pin items to other people?
+
+Yes, you can. Just load an item and pin it to another participant. A "Pinning..." countdown will be shown for a few seconds. While the countdown is active, you can still move the item, rotate it or take it back off to stop the countdown.
+
+When the countdown is over, the model will load on their side and pin to their model (when it's fully downloaded on their side). It is now considered "their" item.
+
+You can also take other people's items by clicking them. A prompt will be shown and ask you "Do you want to take this item?"
+
+If the pinned item is a Live2D item that reacts to tracking, the item will use the tracking values from the person it is pinned to.
+
+If the item is ordered [in between main model layers](https://github.com/DenchiSoft/VTubeStudio/wiki/Between-Layer-Item-Pinning), it will correctly set the order when pinning it to other participants, as long as their model has the same ArtMesh IDs or the special "always in front"/"always in back" modes are used.
+
+[[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/vnet/vnet_cross_pinning_1.png|height=630px]]
+
 
 ## When I try to open the collab screen, it says "Cannot connect to Steam servers"
 
@@ -79,13 +94,19 @@ You can drag/scale/resize your own model. You can drag using the left or right m
 * **[LEFT]:** When you start a left-click drag, your model will be set to the top, above all other participant models. This will happen on your side and for all other participants. They can do the same to set themselves on top.
 * **[RIGHT]:** You can right-click drag to drag your model without changing the model order.
 
+
 [[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/vnet/vnet_gif_drag.gif]]
+
+Alternatively, you can set fixed orders for each participant. Open the **"Session Control Screen"**, turn on **"Use fixed orders"** and click **"Ordering"** to change the orders. These orders will be used on your side only and will apply to all participants, regardless of whether or not you control their position or they control it.
+
+[[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/vnet/vnet_manual_order.png|width=670px]]
+
 
 ## How do I see who has joined the collab?
 
 Open the **"Session Control Screen"**. It's the right button.
 
-[[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/vnet/vnet_control.png|width=670px]]
+[[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/vnet/vnet_control_2.png|width=670px]]
 
 This screen can safely be opened during the session, since it shows no details like Steam ID, etc. It only shows the nicknames the participants have chosen. The host will be marked with a little crown there.
 
@@ -99,6 +120,8 @@ On this screen, you can do 4 things:
 * **[2]:** Show/Hide models per participant. This is good for when only one person is streaming since your VTS won't have to render/animate the models from the other participants.
 * **[3]:** Show/Hide items per participant.
 * **[4]:** Set "smoothing" for that participant (might rename this to "movement buffer" since it's not really smoothing). This lets you set a buffer (between 0 and 1 seconds) for movement data. A bigger buffer allows VTS to remove stuttering caused by network lag but will also introduce a delay. Keep this at 0.05 (default) to 0.10 seconds if you don't experience any stuttering, otherwise increase it until the jittering is gone.
+
+There are also two bars for each participant, showing whether or not they are currently uploading/downloading model or item data. It will also show the upload/download progress, and if you hover your mouse cursor over it, it will show the remaining file size of the upload/download.
 
 ## How do I pin other participants to myself?
 
@@ -133,10 +156,6 @@ Currently, there are a few limitations in place, but you are unlikely to run int
 * **[6]:** Live2D parameter values can't be bigger than 9000 or smaller than -9000.
 * **[7]:** All models/items are kept in memory, so if you load many very big items/models during the session, the VTube Studio RAM usage will grow, so be careful. There is currently no limit in place, so this can potentially crash VTube Studio.
 * **[8]:** The collab time limit is 24 hours. After 24 hours, collabs automatically end and have to be restarted.
-
-## Can I pin items to other people?
-
-Currently you can't. I might consider adding that later.
 
 ## Can I modify my model settings during a collab?
 
