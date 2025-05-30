@@ -1,5 +1,8 @@
 ### ⚠️ THIS WILL BE MIGRATED TO THE MAIN PAGE JUST BEFORE THE RELEASE: https://github.com/DenchiSoft/VTubeStudio/wiki/Between-Layer-Item-Pinning ⚠️ 
 
+
+
+
 Please note that while you can already use this feature, it is **still in development and may be unstable/unfinished**. It's fine to play around with it for now, but it's missing a lot of functionality and polish, such as syncing within-model item position via [VNet](https://github.com/DenchiSoft/VTubeStudio/wiki/Multiplayer) or more detailed pinning controls. This will be added with the full release in early June 2025.
 
 Item scenes made with the beta feature _should_ be compatible with the full feature when it comes out, but I can't guarantee it 100%.
@@ -21,4 +24,17 @@ Currently, an item that has pinning between layers active for a certain model ca
 ## Can this be controlled via the API?
 
 Currently not, but this will be implemented in the full release.
+
+
+
+
+
+
+
+## Syncing via VNet
+
+Within-model position is synced
+
+When cross-pinning, front/back works.
+
 
