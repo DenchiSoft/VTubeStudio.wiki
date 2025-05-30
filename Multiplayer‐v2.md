@@ -73,6 +73,10 @@ When the countdown is over, the model will load on their side and pin to their m
 
 You can also take other people's items by clicking them. A prompt will be shown and ask you "Do you want to take this item?"
 
+If the pinned item is a Live2D item that reacts to tracking, the item will use the tracking values from the person it is pinned to.
+
+If the item is ordered [in between main model layers](https://github.com/DenchiSoft/VTubeStudio/wiki/Between-Layer-Item-Pinning), it will correctly set the order when pinning it to other participants, as long as their model has the same ArtMesh IDs or the special "always in front"/"always in back" modes are used.
+
 [[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/vnet/vnet_cross_pinning_1.png|height=630px]]
 
 
