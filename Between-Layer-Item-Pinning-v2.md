@@ -9,15 +9,15 @@
 
 VTube Studio lets you put [items](https://github.com/DenchiSoft/VTubeStudio/wiki/Item-System) in between the layers of your loaded main Live2D model. First, make sure you have a Live2D model loaded and load any item. This works with Live2D items or image items like PNGs or GIFs. Then, **click and hold** the item for 1 second.
 
-Alternatively, open the "loaded items list" menu using this button and select your item:
-
-[[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/between_item_pin_open.jpg]]
-
 This menu should appear:
 
 [[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/between_layer_pinning_2.jpg]]
 
-From this menu, you can configure various options for the item. To put the item between the model layers, turn on "Put item in model" and select the layer you want to put the item on. The item will be inserted **above** the selected layer. The actual "item order" of the item in relation to other items in the scene will be ignored when this is active.
+Alternatively, open the "loaded items list" menu using this button and select your item:
+
+[[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/between_item_pin_open.jpg]]
+
+From this menu for your item, you can configure various options for it. To put the item between the model layers, turn on "Put item in model" and select the layer you want to put the item on. The item will be inserted **above** the selected layer. The actual "item order" of the item in relation to other items in the scene will be ignored when this is active.
 
 
 [[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/hint_top.png]]
