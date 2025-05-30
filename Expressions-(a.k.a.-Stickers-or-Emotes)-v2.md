@@ -50,6 +50,8 @@ The following modes are supported:
 
 The "multiply" mode can for example be used to invert tracking values by setting a multiplier of `-1`.
 
+[[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/mult_param_example.gif]]
+
 The Add/Multiply stack for a given parameter is calculated and applied **after everything else**. For example:
 * If you have two expressions that apply a `0.5` multiplier to the Live2D parameter `ParamA`, the final multiplier will be `0.25` for this parameter.
 * If after applying tracking, animations, etc. the Live2D parameter `ParamA` has a value of 10 and there is a multiplier set for it to `0.5` using an expression, the final value will be 5.
