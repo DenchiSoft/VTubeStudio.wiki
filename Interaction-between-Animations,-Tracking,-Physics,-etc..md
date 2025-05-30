@@ -25,7 +25,7 @@ When control of a Live2D parameter is passed between value-providers, it is alwa
 Each parameter in an expression has a "mode". The following modes are supported:
 * **Overwrite:** Default mode. Just sets the parameter to the set value.
 * **Add:** Adds the set value to the parameter.
-* **Overwrite:** Multiplies the parameter with the set value.
+* **Multiply:** Multiplies the parameter with the set value.
 
 The Add/Multiply stack for a given parameter is calculated and applied **after everything else**. For example:
 * If you have two expressions that apply a `0.5` multiplier to the Live2D parameter `ParamA`, the final multiplier will be `0.25` for this parameter.
