@@ -51,9 +51,15 @@ Live2D items can be **split** in two parts, front and back, by selecting a layer
 
 That way, you can create assets that "wrap around" the model, for example to make it look like the model is really wearing a hat, blanket, etc.
 
-**TODO: IMAGE, before-after with hat, 3 images**
+[[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/within_model_setup.jpg]]
 
 It's worth noting that just like with normal items, VTube Studio will automatically adjust the front/back part orders every frame when the layer orders of the main model change while the model is loaded. However, VTube Studio ensures that the front part doesn't move behind the back part.
+
+### For Modelers/Riggers: Setting up the Live2D Item Split Point
+
+The split point (front/back) for Live2D items can be set up in VTube Studio before you send the item to your clients. Any layer can be used as split point, but if you want VTube Studio to automatically set a default split point for the item, just include "`split`" (case-inseisitive) in a layer name. VTube Studio will use the first layer with `split` in the name as the default split point.
+
+[[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/within_model_split_setup.jpg]]
 
 ## Special Pinning Options
 
