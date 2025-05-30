@@ -8,7 +8,7 @@ Item scenes made with the beta feature _should_ be compatible with the full feat
 
 First, make sure you have a Live2D model loaded. Then, load any Item. This works with Live2D Items or image Items like PNGs or GIFs. Then, click and hold the item for 1 second. This menu should appear:
 
-[[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/between_layer_pin_2.png]]
+[[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/between_layer_pin_1.png]]
 
 From there, you can select a layer within the loaded Live2D model by its order within the model. The Item will be placed BELOW that layer within your model. The actual "item order" of the Item in relation to other items in the scene will be ignored when this is active.
 
