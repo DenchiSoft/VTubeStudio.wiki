@@ -6,6 +6,9 @@ Put link here
 
 ## Details
 
+Connection:
+https://www.sony.co.jp/en/Products/mocopi-dev/en/documents/mocopiPC/HowTo_mocopiPC.html
+
 [[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/mocopi_1_x.png]]
 
 ## Setup
