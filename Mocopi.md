@@ -13,6 +13,8 @@ https://www.sony.co.jp/en/Products/mocopi-dev/en/documents/mocopiPC/HowTo_mocopi
 
 ## Setup
 
+iOS, Android and hardware data receiver
+
 ## Supported Parameters
 
 
