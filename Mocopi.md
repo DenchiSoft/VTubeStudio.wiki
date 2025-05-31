@@ -9,6 +9,8 @@ Put link here
 Connection:
 https://www.sony.co.jp/en/Products/mocopi-dev/en/documents/mocopiPC/HowTo_mocopiPC.html
 
+Or on phone: https://www.sony.co.jp/en/Products/mocopi-dev/en/documents/ReceiverPlugin/SendData.html
+
 [[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/mocopi_1_x.png]]
 
 ## Setup
