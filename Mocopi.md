@@ -48,6 +48,8 @@ iOS, Android and hardware data receiver
 * MocopiLowerLegRightAngleY
 * MocopiLowerLegRightAngle
 
+## Combining with Webcam/iOS/Android Tracking
+
 ## Troubleshooting & FAQ
 
 Info: Smartphone power-saving mode
