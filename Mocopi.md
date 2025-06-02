@@ -144,9 +144,15 @@ All mocopi tracking parameters will fade back to 0 when VTube Studio stops recei
 
 ## Troubleshooting & FAQ
 
-Multiple mocopi trackers?
+### What if I have multiple mocopi trackers sending data at the same time?
 
-Info: Smartphone power-saving mode
+VTube Studio will only receive data from one mocopi tracker at a time. Any additional trackers sending in data will be ignored.
 
+### When I put the mocopi smartphone app in the background, it stops sending data. What can I do?
+
+On Android, depending on your device, apps will be prevented from accessing bluetooth or the local network when they are not in focus. This is done to save energy. This will cause the mocopi app running in the background to lose connection with either the mocopi trackers (bluetooth) or with VTube Studio (Wifi).
+
+To fix this, make sure the mocopi app has all power saving options turned off (in your Android settings) so unrestricted battery usage in the background is granted.
 
 [[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/mocopi_battery.jpg]]
+
