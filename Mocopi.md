@@ -14,6 +14,8 @@ The Sony mocopi team has provided an example Live2D model that is set up for VTu
 
 https://www.sony.co.jp/en/Products/mocopi-dev/en/downloads/DownloadInfo.html#RAYNOS
 
+The file to download is `RAYNOS-chan-avatar_for_VTubeStudio_v1.0.0.zip​`
+
 **Note:** The model can be used freely on stream, but there may be some restrictions. Please read the _Character License Agreement_ provided before downloading the model.
 
 ## Setup
