@@ -40,7 +40,9 @@ By default, VTube Studio hides the mocopi tracking parameters in the tracking pa
 
 **Important note about mocopi tracking parameter ranges:** The parameter ranges noted in the list below are just the default min/max values used by VTube Studio for new parameter mappings. For some parameters like `MocopiAngleX` that have a listed range of [-30, 30] the parameter can go far beyond those values. For parameters with a [-180, 180] range, they cannot go beyond that range: once the parameter reaches one end of the range, it will jump to the other end (360°, centered around 0 with 180° in both directions).
 
-After doing that, the following parameters will be available:
+For more details on how the parameters and motion ranges work, it is recommended to look at the mocopi Live2D model provided by Sony (linked above).
+
+After turning on **"show tracking parameters"** in the VTube Studio mocopi settings, the following parameters will be available:
 
 * `MocopiConnected`
   * **Range:** [0, 1]
@@ -58,23 +60,23 @@ After doing that, the following parameters will be available:
   * **Range:** [-30, 30]
   * **Info:** Head left/right lean.
 * `MocopiBodyAngleX`
-  * **Range:** [AAAAA, BBBBB]
-  * **Info:** AAAAAAAAAAAAAAAAAAAA
+  * **Range:** [-10, 10]
+  * **Info:** Body left/right rotation.
 * `MocopiBodyAngleY`
-  * **Range:** [AAAAA, BBBBB]
-  * **Info:** AAAAAAAAAAAAAAAAAAAA
+  * **Range:** [-10, 10]
+  * **Info:** Body lean forward/backward rotation.
 * `MocopiBodyAngleZ`
-  * **Range:** [AAAAA, BBBBB]
-  * **Info:** AAAAAAAAAAAAAAAAAAAA
+  * **Range:** [-10, 10]
+  * **Info:** Body lean left/right rotation.
 * `MocopiBodyPositionX`
-  * **Range:** [AAAAA, BBBBB]
-  * **Info:** AAAAAAAAAAAAAAAAAAAA
+  * **Range:** [-1, 1]
+  * **Info:** Absolute body position: X.
 * `MocopiBodyPositionY`
-  * **Range:** [AAAAA, BBBBB]
-  * **Info:** AAAAAAAAAAAAAAAAAAAA
+  * **Range:** [-1, 1]
+  * **Info:**  Absolute body position: Y.
 * `MocopiBodyPositionZ`
-  * **Range:** [AAAAA, BBBBB]
-  * **Info:** AAAAAAAAAAAAAAAAAAAA
+  * **Range:** [-1, 1]
+  * **Info:**  Absolute body position: Z.
 * `MocopiUpperArmLeftAngleY`
   * **Range:** [AAAAA, BBBBB]
   * **Info:** AAAAAAAAAAAAAAAAAAAA
