@@ -21,11 +21,11 @@ https://www.sony.co.jp/en/Products/mocopi-dev/en/downloads/DownloadInfo.html#RAY
 The first step is to set up your mocopi devices to send data to VTube Studio. The mocopi devices cannot directly connect to VTube Studio. You have to use the mocopi **iOS/Android** app or the Windows **PC app**.
 
 * **iOS/Android app:** Runs on your smartphone and receives data from the mocopi trackers. Then sends that data to VTube Studio over your local network/Wifi.
-  * Free.
+  * **Free**.
   * More info: https://www.sony.co.jp/en/Products/mocopi-dev/en/documents/ReceiverPlugin/SendData.html
 
 * **PC app:** Runs directly on your PC and receives data from the mocopi trackers. The [Sony mocopi sensor data receiver](https://electronics.sony.com/more/mocopi/all-mocopi/p/qmpr1) is required for this and has to be connected to your PC via USB. Also sends that data to VTube Studio over your local network (runs on same PC).
-  * PC app requires monthly subscription to use USB sensor data receiver.
+  * PC app requires **monthly subscription** to use USB sensor data receiver.
   * More info: https://www.sony.co.jp/en/Products/mocopi-dev/en/documents/mocopiPC/HowTo_mocopiPC.html
 
 Generally, the way to use those apps is the same: Connect your mocopi devices, then set up the connection to VTube Studio. For the connection to VTube Studio, check your IP and selected port on the mocopi configuration page in VTube Studio. Then, put that **IP** and **port** into the 3rd party connection configuration in the mocopi app.
@@ -40,39 +40,93 @@ By default, VTube Studio hides the mocopi tracking parameters in the tracking pa
 
 After doing that, the following parameters will be available:
 
-* MocopiConnected
-* MocopiHipAngleZ
-* MocopiAngleX
-* MocopiAngleY
-* MocopiAngleZ
-* MocopiBodyAngleX
-* MocopiBodyAngleY
-* MocopiBodyAngleZ
-* MocopiBodyPositionX
-* MocopiBodyPositionY
-* MocopiBodyPositionZ
-* MocopiUpperArmLeftAngleY
-* MocopiUpperArmLeftAngleZ
-* MocopiUpperArmRightAngleY
-* MocopiUpperArmRightAngleZ
-* MocopiLowerArmLeftAngleX
-* MocopiLowerArmLeftAngleY
-* MocopiLowerArmLeftAngleZ
-* MocopiLowerArmRightAngleX
-* MocopiLowerArmRightAngleY
-* MocopiLowerArmRightAngleZ
-* MocopiUpperLegLeftAngleY
-* MocopiUpperLegLeftAngleZ
-* MocopiUpperLegRightAngleY
-* MocopiUpperLegRightAngleZ
-* MocopiLowerLegLeftAngleY
-* MocopiLowerLegLeftAngleZ
-* MocopiLowerLegRightAngleY
-* MocopiLowerLegRightAngle
+* **MocopiConnected**
+  * **Range:** [0, 1]
+  * **Info:** 0 when no mocopi receiver is turned off or when no data is currently received. 1 when data is received from mocopi.
+* **MocopiHipAngleZ**
+  * **Range:** [AAAAA, BBBBB]
+  * **Info:** AAAAAAAAAAAAAAAAAAAA
+* **MocopiAngleX**
+  * **Range:** [AAAAA, BBBBB]
+  * **Info:** AAAAAAAAAAAAAAAAAAAA
+* **MocopiAngleY**
+  * **Range:** [AAAAA, BBBBB]
+  * **Info:** AAAAAAAAAAAAAAAAAAAA
+* **MocopiAngleZ**
+  * **Range:** [AAAAA, BBBBB]
+  * **Info:** AAAAAAAAAAAAAAAAAAAA
+* **MocopiBodyAngleX**
+  * **Range:** [AAAAA, BBBBB]
+  * **Info:** AAAAAAAAAAAAAAAAAAAA
+* **MocopiBodyAngleY**
+  * **Range:** [AAAAA, BBBBB]
+  * **Info:** AAAAAAAAAAAAAAAAAAAA
+* **MocopiBodyAngleZ**
+  * **Range:** [AAAAA, BBBBB]
+  * **Info:** AAAAAAAAAAAAAAAAAAAA
+* **MocopiBodyPositionX**
+  * **Range:** [AAAAA, BBBBB]
+  * **Info:** AAAAAAAAAAAAAAAAAAAA
+* **MocopiBodyPositionY**
+  * **Range:** [AAAAA, BBBBB]
+  * **Info:** AAAAAAAAAAAAAAAAAAAA
+* **MocopiBodyPositionZ**
+  * **Range:** [AAAAA, BBBBB]
+  * **Info:** AAAAAAAAAAAAAAAAAAAA
+* **MocopiUpperArmLeftAngleY**
+  * **Range:** [AAAAA, BBBBB]
+  * **Info:** AAAAAAAAAAAAAAAAAAAA
+* **MocopiUpperArmLeftAngleZ**
+  * **Range:** [AAAAA, BBBBB]
+  * **Info:** AAAAAAAAAAAAAAAAAAAA
+* **MocopiUpperArmRightAngleY**
+  * **Range:** [AAAAA, BBBBB]
+  * **Info:** AAAAAAAAAAAAAAAAAAAA
+* **MocopiUpperArmRightAngleZ**
+  * **Range:** [AAAAA, BBBBB]
+  * **Info:** AAAAAAAAAAAAAAAAAAAA
+* **MocopiLowerArmLeftAngleX**
+  * **Range:** [AAAAA, BBBBB]
+  * **Info:** AAAAAAAAAAAAAAAAAAAA
+* **MocopiLowerArmLeftAngleY**
+  * **Range:** [AAAAA, BBBBB]
+  * **Info:** AAAAAAAAAAAAAAAAAAAA
+* **MocopiLowerArmLeftAngleZ**
+  * **Range:** [AAAAA, BBBBB]
+  * **Info:** AAAAAAAAAAAAAAAAAAAA
+* **MocopiLowerArmRightAngleX**
+  * **Range:** [AAAAA, BBBBB]
+  * **Info:** AAAAAAAAAAAAAAAAAAAA
+* **MocopiLowerArmRightAngleY**
+  * **Range:** [AAAAA, BBBBB]
+  * **Info:** AAAAAAAAAAAAAAAAAAAA
+* **MocopiLowerArmRightAngleZ**
+  * **Range:** [AAAAA, BBBBB]
+  * **Info:** AAAAAAAAAAAAAAAAAAAA
+* **MocopiUpperLegLeftAngleY**
+  * **Range:** [AAAAA, BBBBB]
+  * **Info:** AAAAAAAAAAAAAAAAAAAA
+* **MocopiUpperLegLeftAngleZ**
+  * **Range:** [AAAAA, BBBBB]
+  * **Info:** AAAAAAAAAAAAAAAAAAAA
+* **MocopiUpperLegRightAngleY**
+  * **Range:** [AAAAA, BBBBB]
+  * **Info:** AAAAAAAAAAAAAAAAAAAA
+* **MocopiUpperLegRightAngleZ**
+  * **Range:** [AAAAA, BBBBB]
+  * **Info:** AAAAAAAAAAAAAAAAAAAA
+* **MocopiLowerLegLeftAngleY**
+  * **Range:** [AAAAA, BBBBB]
+  * **Info:** AAAAAAAAAAAAAAAAAAAA
+* **MocopiLowerLegLeftAngleZ**
+* **MocopiLowerLegRightAngleY**
+* **MocopiLowerLegRightAngle**
 
 ## Combining with Webcam/iOS/Android Tracking
 
 ## Troubleshooting & FAQ
+
+Multiple mocopi trackers?
 
 Info: Smartphone power-saving mode
 
