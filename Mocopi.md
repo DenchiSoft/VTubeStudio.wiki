@@ -119,8 +119,14 @@ After doing that, the following parameters will be available:
   * **Range:** [AAAAA, BBBBB]
   * **Info:** AAAAAAAAAAAAAAAAAAAA
 * **MocopiLowerLegLeftAngleZ**
+  * **Range:** [AAAAA, BBBBB]
+  * **Info:** AAAAAAAAAAAAAAAAAAAA
 * **MocopiLowerLegRightAngleY**
+  * **Range:** [AAAAA, BBBBB]
+  * **Info:** AAAAAAAAAAAAAAAAAAAA
 * **MocopiLowerLegRightAngle**
+  * **Range:** [AAAAA, BBBBB]
+  * **Info:** AAAAAAAAAAAAAAAAAAAA
 
 ## Combining with Webcam/iOS/Android Tracking
 
