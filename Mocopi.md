@@ -1,5 +1,9 @@
 Short basic explanation...
 
+<br>
+<img src="https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/mocopi_example_dance.gif" width="690" /> 
+<br>
+
 ## Example Model
 
 Put link here
@@ -11,7 +15,7 @@ https://www.sony.co.jp/en/Products/mocopi-dev/en/documents/mocopiPC/HowTo_mocopi
 
 Or on phone: https://www.sony.co.jp/en/Products/mocopi-dev/en/documents/ReceiverPlugin/SendData.html
 
-[[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/mocopi_1_x.png]]
+[[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/mocopi_1.png]]
 
 ## Setup
 
