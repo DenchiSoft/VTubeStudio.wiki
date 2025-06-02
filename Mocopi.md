@@ -38,97 +38,107 @@ Then, click "start sending data" in the mocopi app and make sure the mocopi rece
 
 By default, VTube Studio hides the mocopi tracking parameters in the tracking parameter list when setting up your model. If you want to use mocopi, make sure you turn on **"show tracking parameters"** in the mocopi config in VTube Studio.
 
+**Important note about mocopi tracking parameter ranges:** The parameter ranges noted in the list below are just the default min/max values used by VTube Studio for new parameter mappings. For some parameters like `MocopiAngleX` that have a listed range of [-30, 30] the parameter can go far beyond those values. For parameters with a [-180, 180] range, they cannot go beyond that range: once the parameter reaches one end of the range, it will jump to the other end (360°, centered around 0 with 180° in both directions).
+
 After doing that, the following parameters will be available:
 
-* **MocopiConnected**
+* `MocopiConnected`
   * **Range:** [0, 1]
-  * **Info:** 0 when no mocopi receiver is turned off or when no data is currently received. 1 when data is received from mocopi.
-* **MocopiHipAngleZ**
+  * **Info:** 0 when VTube Studio mocopi receiver is turned off or when no data is currently received. 1 when data is received from mocopi.
+* `MocopiHipAngleZ`
+  * **Range:** [-30, 30]
+  * **Info:** Hip sway angle. - is left, + is right.
+* `MocopiAngleX`
+  * **Range:** [-30, 30]
+  * **Info:** Head left/right rotation (head shake).
+* `MocopiAngleY`
+  * **Range:** [-30, 30]
+  * **Info:** Head up/down rotation (head nod).
+* `MocopiAngleZ`
+  * **Range:** [-30, 30]
+  * **Info:** Head left/right lean.
+* `MocopiBodyAngleX`
   * **Range:** [AAAAA, BBBBB]
   * **Info:** AAAAAAAAAAAAAAAAAAAA
-* **MocopiAngleX**
+* `MocopiBodyAngleY`
   * **Range:** [AAAAA, BBBBB]
   * **Info:** AAAAAAAAAAAAAAAAAAAA
-* **MocopiAngleY**
+* `MocopiBodyAngleZ`
   * **Range:** [AAAAA, BBBBB]
   * **Info:** AAAAAAAAAAAAAAAAAAAA
-* **MocopiAngleZ**
+* `MocopiBodyPositionX`
   * **Range:** [AAAAA, BBBBB]
   * **Info:** AAAAAAAAAAAAAAAAAAAA
-* **MocopiBodyAngleX**
+* `MocopiBodyPositionY`
   * **Range:** [AAAAA, BBBBB]
   * **Info:** AAAAAAAAAAAAAAAAAAAA
-* **MocopiBodyAngleY**
+* `MocopiBodyPositionZ`
   * **Range:** [AAAAA, BBBBB]
   * **Info:** AAAAAAAAAAAAAAAAAAAA
-* **MocopiBodyAngleZ**
+* `MocopiUpperArmLeftAngleY`
   * **Range:** [AAAAA, BBBBB]
   * **Info:** AAAAAAAAAAAAAAAAAAAA
-* **MocopiBodyPositionX**
+* `MocopiUpperArmLeftAngleZ`
   * **Range:** [AAAAA, BBBBB]
   * **Info:** AAAAAAAAAAAAAAAAAAAA
-* **MocopiBodyPositionY**
+* `MocopiUpperArmRightAngleY`
   * **Range:** [AAAAA, BBBBB]
   * **Info:** AAAAAAAAAAAAAAAAAAAA
-* **MocopiBodyPositionZ**
+* `MocopiUpperArmRightAngleZ`
   * **Range:** [AAAAA, BBBBB]
   * **Info:** AAAAAAAAAAAAAAAAAAAA
-* **MocopiUpperArmLeftAngleY**
+* `MocopiLowerArmLeftAngleX`
   * **Range:** [AAAAA, BBBBB]
   * **Info:** AAAAAAAAAAAAAAAAAAAA
-* **MocopiUpperArmLeftAngleZ**
+* `MocopiLowerArmLeftAngleY`
   * **Range:** [AAAAA, BBBBB]
   * **Info:** AAAAAAAAAAAAAAAAAAAA
-* **MocopiUpperArmRightAngleY**
+* `MocopiLowerArmLeftAngleZ`
   * **Range:** [AAAAA, BBBBB]
   * **Info:** AAAAAAAAAAAAAAAAAAAA
-* **MocopiUpperArmRightAngleZ**
+* `MocopiLowerArmRightAngleX`
   * **Range:** [AAAAA, BBBBB]
   * **Info:** AAAAAAAAAAAAAAAAAAAA
-* **MocopiLowerArmLeftAngleX**
+* `MocopiLowerArmRightAngleY`
   * **Range:** [AAAAA, BBBBB]
   * **Info:** AAAAAAAAAAAAAAAAAAAA
-* **MocopiLowerArmLeftAngleY**
+* `MocopiLowerArmRightAngleZ`
   * **Range:** [AAAAA, BBBBB]
   * **Info:** AAAAAAAAAAAAAAAAAAAA
-* **MocopiLowerArmLeftAngleZ**
+* `MocopiUpperLegLeftAngleY`
   * **Range:** [AAAAA, BBBBB]
   * **Info:** AAAAAAAAAAAAAAAAAAAA
-* **MocopiLowerArmRightAngleX**
+* `MocopiUpperLegLeftAngleZ`
   * **Range:** [AAAAA, BBBBB]
   * **Info:** AAAAAAAAAAAAAAAAAAAA
-* **MocopiLowerArmRightAngleY**
+* `MocopiUpperLegRightAngleY`
   * **Range:** [AAAAA, BBBBB]
   * **Info:** AAAAAAAAAAAAAAAAAAAA
-* **MocopiLowerArmRightAngleZ**
+* `MocopiUpperLegRightAngleZ`
   * **Range:** [AAAAA, BBBBB]
   * **Info:** AAAAAAAAAAAAAAAAAAAA
-* **MocopiUpperLegLeftAngleY**
+* `MocopiLowerLegLeftAngleY`
   * **Range:** [AAAAA, BBBBB]
   * **Info:** AAAAAAAAAAAAAAAAAAAA
-* **MocopiUpperLegLeftAngleZ**
+* `MocopiLowerLegLeftAngleZ`
   * **Range:** [AAAAA, BBBBB]
   * **Info:** AAAAAAAAAAAAAAAAAAAA
-* **MocopiUpperLegRightAngleY**
+* `MocopiLowerLegRightAngleY`
   * **Range:** [AAAAA, BBBBB]
   * **Info:** AAAAAAAAAAAAAAAAAAAA
-* **MocopiUpperLegRightAngleZ**
-  * **Range:** [AAAAA, BBBBB]
-  * **Info:** AAAAAAAAAAAAAAAAAAAA
-* **MocopiLowerLegLeftAngleY**
-  * **Range:** [AAAAA, BBBBB]
-  * **Info:** AAAAAAAAAAAAAAAAAAAA
-* **MocopiLowerLegLeftAngleZ**
-  * **Range:** [AAAAA, BBBBB]
-  * **Info:** AAAAAAAAAAAAAAAAAAAA
-* **MocopiLowerLegRightAngleY**
-  * **Range:** [AAAAA, BBBBB]
-  * **Info:** AAAAAAAAAAAAAAAAAAAA
-* **MocopiLowerLegRightAngle**
+* `MocopiLowerLegRightAngle`
   * **Range:** [AAAAA, BBBBB]
   * **Info:** AAAAAAAAAAAAAAAAAAAA
 
 ## Combining with Webcam/iOS/Android Tracking
+
+When using mocopi, all normal tracking parameters still work as usual. You can combine it with webcam- or smartphone-based face tracking.
+
+If you want to use mocopi for head rotation tracking, you can use these parameters: `MocopiAngleX`, `MocopiAngleY`, `MocopiAngleZ`
+
+While the mocopi receiver in VTube Studio is turned off or while no data is received from mocopi trackers, these parameters will automatically use any head tracking data available from the webcam or smartphone tracker instead.
+
+All mocopi tracking parameters will fade back to 0 when VTube Studio stops receiving data from mocopi trackers.
 
 ## Troubleshooting & FAQ
 
