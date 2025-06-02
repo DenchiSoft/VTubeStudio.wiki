@@ -55,3 +55,6 @@ iOS, Android and hardware data receiver
 ## Troubleshooting & FAQ
 
 Info: Smartphone power-saving mode
+
+
+[[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/mocopi_battery.jpg]]
