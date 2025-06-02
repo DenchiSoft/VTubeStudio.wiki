@@ -77,60 +77,35 @@ After turning on **"show tracking parameters"** in the VTube Studio mocopi setti
 * `MocopiBodyPositionZ`
   * **Range:** [-1, 1]
   * **Info:**  Absolute body position: Z.
-* `MocopiUpperArmLeftAngleY`
-  * **Range:** [AAAAA, BBBBB]
-  * **Info:** AAAAAAAAAAAAAAAAAAAA
-* `MocopiUpperArmLeftAngleZ`
-  * **Range:** [AAAAA, BBBBB]
-  * **Info:** AAAAAAAAAAAAAAAAAAAA
-* `MocopiUpperArmRightAngleY`
-  * **Range:** [AAAAA, BBBBB]
-  * **Info:** AAAAAAAAAAAAAAAAAAAA
-* `MocopiUpperArmRightAngleZ`
-  * **Range:** [AAAAA, BBBBB]
-  * **Info:** AAAAAAAAAAAAAAAAAAAA
-* `MocopiLowerArmLeftAngleX`
-  * **Range:** [AAAAA, BBBBB]
-  * **Info:** AAAAAAAAAAAAAAAAAAAA
-* `MocopiLowerArmLeftAngleY`
-  * **Range:** [AAAAA, BBBBB]
-  * **Info:** AAAAAAAAAAAAAAAAAAAA
-* `MocopiLowerArmLeftAngleZ`
-  * **Range:** [AAAAA, BBBBB]
-  * **Info:** AAAAAAAAAAAAAAAAAAAA
-* `MocopiLowerArmRightAngleX`
-  * **Range:** [AAAAA, BBBBB]
-  * **Info:** AAAAAAAAAAAAAAAAAAAA
-* `MocopiLowerArmRightAngleY`
-  * **Range:** [AAAAA, BBBBB]
-  * **Info:** AAAAAAAAAAAAAAAAAAAA
-* `MocopiLowerArmRightAngleZ`
-  * **Range:** [AAAAA, BBBBB]
-  * **Info:** AAAAAAAAAAAAAAAAAAAA
-* `MocopiUpperLegLeftAngleY`
-  * **Range:** [AAAAA, BBBBB]
-  * **Info:** AAAAAAAAAAAAAAAAAAAA
-* `MocopiUpperLegLeftAngleZ`
-  * **Range:** [AAAAA, BBBBB]
-  * **Info:** AAAAAAAAAAAAAAAAAAAA
-* `MocopiUpperLegRightAngleY`
-  * **Range:** [AAAAA, BBBBB]
-  * **Info:** AAAAAAAAAAAAAAAAAAAA
-* `MocopiUpperLegRightAngleZ`
-  * **Range:** [AAAAA, BBBBB]
-  * **Info:** AAAAAAAAAAAAAAAAAAAA
-* `MocopiLowerLegLeftAngleY`
-  * **Range:** [AAAAA, BBBBB]
-  * **Info:** AAAAAAAAAAAAAAAAAAAA
-* `MocopiLowerLegLeftAngleZ`
-  * **Range:** [AAAAA, BBBBB]
-  * **Info:** AAAAAAAAAAAAAAAAAAAA
-* `MocopiLowerLegRightAngleY`
-  * **Range:** [AAAAA, BBBBB]
-  * **Info:** AAAAAAAAAAAAAAAAAAAA
-* `MocopiLowerLegRightAngle`
-  * **Range:** [AAAAA, BBBBB]
-  * **Info:** AAAAAAAAAAAAAAAAAAAA
+* `MocopiUpperArmLeftAngleY` / `MocopiUpperArmRightAngleY`
+  * **Range:** [-90, 90]
+  * **Info:** Upper arm forwards/backwards rotation.
+* `MocopiUpperArmLeftAngleZ` / `MocopiUpperArmRightAngleZ`
+  * **Range:** [-180, 180]
+  * **Info:** Upper arm up/down rotation (360° rotation).
+* `MocopiLowerArmLeftAngleX` / `MocopiLowerArmRightAngleX`
+  * **Range:** [-180, 180]
+  * **Info:** Wrist rotation (360° rotation).
+* `MocopiLowerArmLeftAngleY` / `MocopiLowerArmRightAngleY`
+  * **Range:** [-90, 90]
+  * **Info:** Lower arm forwards/backwards rotation.
+* `MocopiLowerArmLeftAngleZ` / `MocopiLowerArmRightAngleZ`
+  * **Range:** [-180, 180]
+  * **Info:** Lower arm bend (360° rotation). Can go negative when upper arm points inwards.
+
+* `MocopiUpperLegLeftAngleY` / `MocopiUpperLegRightAngleY`
+  * **Range:** [-30, 30]
+  * **Info:** Upper leg forwards/backwards rotation.
+* `MocopiUpperLegLeftAngleZ` / `MocopiUpperLegRightAngleZ`
+  * **Range:** [-30, 30]
+  * **Info:** Upper leg sideways rotation.
+
+* `MocopiLowerLegLeftAngleY` / `MocopiLowerLegRightAngleY`
+  * **Range:** [-30, 30]
+  * **Info:** Lower leg forwards/backwards rotation.
+* `MocopiLowerLegLeftAngleZ` / `MocopiLowerLegRightAngle`
+  * **Range:** [-30, 30]
+  * **Info:** Lower leg sideways rotation.
 
 ## Combining with Webcam/iOS/Android Tracking
 
