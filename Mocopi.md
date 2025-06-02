@@ -22,11 +22,11 @@ The file to download is `RAYNOS-chan-avatar_for_VTubeStudio_v1.0.0.zip​`
 
 The first step is to set up your mocopi devices to send data to VTube Studio. The mocopi devices cannot directly connect to VTube Studio. You have to use the mocopi **iOS/Android** app or the Windows **PC app**.
 
-* **iOS/Android app:** Runs on your smartphone and receives data from the mocopi trackers. Then sends that data to VTube Studio over your local network/Wifi.
+* **mocopi iOS/Android app:** Runs on your smartphone and receives data from the mocopi trackers. Then sends that data to VTube Studio over your local network/Wifi.
   * **Free**.
   * More info: https://www.sony.co.jp/en/Products/mocopi-dev/en/documents/ReceiverPlugin/SendData.html
 
-* **PC app:** Runs directly on your PC and receives data from the mocopi trackers. The [Sony mocopi sensor data receiver](https://electronics.sony.com/more/mocopi/all-mocopi/p/qmpr1) is required for this and has to be connected to your PC via USB. Also sends that data to VTube Studio over your local network (runs on same PC).
+* **mocopi desktop PC app:** Runs directly on your PC and receives data from the mocopi trackers. The [Sony mocopi sensor data receiver](https://electronics.sony.com/more/mocopi/all-mocopi/p/qmpr1) is required for this and has to be connected to your PC via USB. Also sends that data to VTube Studio over your local network (runs on same PC).
   * PC app requires **monthly subscription** to use USB sensor data receiver.
   * More info: https://www.sony.co.jp/en/Products/mocopi-dev/en/documents/mocopiPC/HowTo_mocopiPC.html
 
