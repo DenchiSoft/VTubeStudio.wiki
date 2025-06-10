@@ -57,6 +57,7 @@ VTS Manual
 - [Google Mediapipe Face Tracker](https://github.com/DenchiSoft/VTubeStudio/wiki/Mediapipe-Webcam-Tracker)
 - [NVIDIA Broadcast Face Tracker](https://github.com/DenchiSoft/VTubeStudio/wiki/NVIDIA-Webcam-Tracker)
 - [[Tobii Eye-Tracker]]
+- [Sony mocopi trackers](https://github.com/DenchiSoft/VTubeStudio/wiki/mocopi)
 - [[Hand-Tracking]]
 - [[Lipsync]]
 - [[Item System]]

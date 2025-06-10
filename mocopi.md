@@ -1,8 +1,8 @@
-You can use [Sony mocopi trackers](https://www.sony.co.jp/en/Products/mocopi-dev/en/documents/Home/Aboutmocopi.html) for body movement motion capture in VTube Studio.
+You can use [Sony mocopi trackers](https://www.bhphotovideo.com/c/product/1794690-REG/sony_qmss1_uscx_mocopi_mobile_motion_capture.html) for body movement motion capture in VTube Studio.
 
 VTube Studio will convert your 3D body movement into tracking parameters that you can easily use in your 2D models, including body movement, head movement, leg movement and arm/hand movement.
 
-This is supported on **Windows** and **macOS**.
+VTube Studio can receive and use mocopi data on **Windows** and **macOS**.
 
 <br>
 <img src="https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/mocopi_example_dance.gif" width="690" /> 
@@ -26,7 +26,7 @@ The first step is to set up your mocopi devices to send data to VTube Studio. Th
   * **Free**.
   * More info: https://www.sony.co.jp/en/Products/mocopi-dev/en/documents/ReceiverPlugin/SendData.html
 
-* **mocopi desktop PC app:** Runs directly on your PC and receives data from the mocopi trackers. The [Sony mocopi sensor data receiver](https://electronics.sony.com/more/mocopi/all-mocopi/p/qmpr1) is required for this and has to be connected to your PC via USB. Also sends that data to VTube Studio over your local network (runs on same PC).
+* **mocopi desktop PC app:** Runs directly on your PC and receives data from the mocopi trackers. The [Sony mocopi sensor data receiver](https://www.bhphotovideo.com/c/product/1878122-REG/sony_qmpr1_sensor_data_receiver_for.html) is required for this and has to be connected to your PC via USB. Also sends that data to VTube Studio over your local network (runs on same PC).
   * PC app requires **monthly subscription** to use USB sensor data receiver.
   * More info: https://www.sony.co.jp/en/Products/mocopi-dev/en/documents/mocopiPC/HowTo_mocopiPC.html
 
