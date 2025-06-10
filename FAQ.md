@@ -19,6 +19,8 @@ Don’t worry so much that people could see your face. You are beautiful! ♥
 
 ## How do I buy VTube Studio? Why should I? Can I use it commercially?
 
+If you use VTube Studio commercially, (YouTube superchats, monetized Twitch, etc.) you'll have to buy at least one of the paid versions. Which one you buy is up to you. This is a required due to Live2D licensing.
+
 There are two ways to purchase VTube Studio depending on how you want to use it.
  
 * **I want to use iPhone/Android tracking only.**
@@ -46,8 +48,6 @@ I know the watermark is super cute, but please buy VTube Studio regardless! Due 
 By the way, the animation was made by Walfie (@walfieee) 
 
 [[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/hint_bottom.png]]
-
-If you use VTube Studio commercially, (YouTube superchats, monetized Twitch, etc.) you'll have to buy at least one of the paid versions. Which one you buy is up to you.
 
 This only applies to individual creators, smaller VTuber agencies and smaller companies in general. As a bigger company, you will need additional licensing. Please refer to the VTube Studio EULA for more information and/or contact us directly.
 
