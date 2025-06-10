@@ -3,7 +3,7 @@
 
 <br/>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/accidental_reveal.png" />
+  <img src="https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/accidental_reveal_2.png" />
 </p>
 <br/>
 
@@ -31,6 +31,8 @@ There are two ways to purchase VTube Studio depending on how you want to use it.
   * Purchase the "remove watermark" DLC to remove the watermark.
 
 If you want to use both webcam- and iOS/Android-tracking, you’ll have to buy VTS on iPhone/Android and Steam.
+
+Generally, for 
 
 <br/>
 <p align="center">
