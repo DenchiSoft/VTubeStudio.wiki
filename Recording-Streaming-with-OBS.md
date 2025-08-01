@@ -29,6 +29,8 @@ Then, turn on Spout2 in VTube Studio.
 
 Finally, create a Spout2 source in OBS like this.
 
+To get the most accurate colors in OBS, make sure the **"Composite mode"** is set to **"Premultiplied Alpha"**. This is especially important if your model has semi-transparent parts or if you're using [post-processing visual effects](https://github.com/DenchiSoft/VTubeStudio/wiki/Visual-Effects) like bloom. These effects will be cut off if they're not above the model or have incorrect colors if you are not using premultiplied alpha. When using premultiplied alpha, it is important that the background in VTube Studio is set to TRANSPARENT BLACK.
+
 *Note:* Instead of "First available sender", you can also directly choose **"VTubeStudioSpout"**, here. If you have multiple VTube Studio windows active, they will show up as **"VTubeStudioSpout2"**, **"VTubeStudioSpout3"**, ...
 
 [[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/obs_spout2_settings.png]]
