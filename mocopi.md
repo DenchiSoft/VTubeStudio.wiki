@@ -1,4 +1,15 @@
+
 You can use [Sony mocopi trackers](https://www.bhphotovideo.com/c/product/1794690-REG/sony_qmss1_uscx_mocopi_mobile_motion_capture.html) for body movement motion capture in VTube Studio.
+
+***
+
+### This page is available in Japanese and Chinese here:
+
+* Japanses tutorial：https://sony.co.jp/en/Products/mocopi-dev/jp/documents/VTubeStudio/mocopi_VTubeStudio_HowTo.html
+* Chinese tutorial：https://sony.co.jp/en/Products/mocopi-dev/zh-cn/documents/VTubeStudio/mocopi_VTubeStudio_HowTo.html
+
+
+***
 
 VTube Studio will convert your 3D body movement into tracking parameters that you can easily use in your 2D models, including body movement, head movement, leg movement and arm/hand movement.
 
