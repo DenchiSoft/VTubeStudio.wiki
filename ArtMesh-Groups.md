@@ -12,4 +12,5 @@ This page will use the word "layer" when referring to ArtMeshes (technical name 
 
 ## ArtMesh UserData Tags
 
-TODO
+
+[[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/userdata_artmesh.png|alt="Setting up UserData in the Live2D Cubism Editor"]]
