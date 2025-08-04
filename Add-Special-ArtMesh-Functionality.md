@@ -1,5 +1,9 @@
 **Note:** ArtMeshes are parts of your model. They're basically the layers in the base PSD for your model. Some settings can be customized per ArtMesh for your model.
 
+## Setting up layer groups
+
+Instead of setting up functionality like color overlays manually for each ArtMesh/layer, you can alternatively first create a [layer group](https://github.com/DenchiSoft/VTubeStudio/wiki/ArtMesh-Groups) and then use that group to batch-apply the color to all ArtMeshes contained in the group.
+
 ## Customizing ArtMesh functionality for your Model
 
 You can add functionality to individual ArtMeshes in your model by first loading the model and then accessing the following menu.
@@ -8,10 +12,13 @@ You can add functionality to individual ArtMeshes in your model by first loading
 
 The following functionality can be customized/added per ArtMesh for Live2D models:
 
+* [Create layer/ArtMesh groups](https://github.com/DenchiSoft/VTubeStudio/wiki/ArtMesh-Groups)
 * Exclude items from pinning to the ArtMesh.
 * Select ArtMeshes that delete items from the scene when you drop them on there.
 * Customize how the [Display Light Overlay System](https://github.com/DenchiSoft/VTubeStudio/wiki/Display-Light-Overlay) affects the ArtMesh.
 * Customize [multiply/screen color overlay](https://github.com/DenchiSoft/VTubeStudio/wiki/Recoloring-Models-and-Items) for ArtMeshes.
+
+From this menu, you can also turn off smoothing for selected Live2D parameters when sending them via VNet, which can be useful for parameters that repeat or should only have specific discrete values.
 
 This will be described in a bit more detail in the following sections.
 
