@@ -8,7 +8,7 @@ This page will use the word "layer" when referring to ArtMeshes (technical name 
 
 ## Setting up layer groups
 
-To open up the layer group editor, click "Customize Model", then select "Set up layer groups".
+To open up the layer group editor, click **"Customize Model"**, then select **"Set up layer groups"**.
 
 [[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/add_functionality_artmeshes_1.png|alt="Adding functionality to ArtMeshes"]]
 
