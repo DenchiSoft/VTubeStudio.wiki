@@ -4,6 +4,12 @@ This page will use the word "layer" when referring to ArtMeshes (technical name 
 
 ## Setting up layer groups
 
+[[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/add_functionality_artmeshes_1.png|alt="Adding functionality to ArtMeshes"]]
+
+[[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/layer_groups_1.png|alt="Creating layer groups"]]
+
+[[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/layer_groups_2.png|alt="Using layer groups for ArtMesh recoloring"]]
+
 ## ArtMesh UserData Tags
 
 TODO
