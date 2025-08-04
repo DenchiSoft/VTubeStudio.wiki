@@ -64,6 +64,7 @@ VTS Manual
 - [[Live2D-Items]]
 - [Between-Layer Item Pinning](https://github.com/DenchiSoft/VTubeStudio/wiki/Between-Layer-Item-Pinning)
 - [Item Scenes & Item Hotkeys](https://github.com/DenchiSoft/VTubeStudio/wiki/Item-Scenes-and-Item-Hotkeys)
+- [ArtMesh/Layer Groups](https://github.com/DenchiSoft/VTubeStudio/wiki/ArtMesh-Groups)
 - [[Add Special ArtMesh Functionality]]
 - [[Display Light Overlay]]
 - [[VNet Security]]
