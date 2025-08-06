@@ -4,6 +4,7 @@ VTS Manual
 =====================
 - [[Home]]
 - [[Plugins]]
+- [[Joining the Beta]]
 
 ### [[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/usagi_icon_small_w.png|height=36px|width=30px]] Contact
 - [Discord](https://discord.gg/VTubeStudio)
