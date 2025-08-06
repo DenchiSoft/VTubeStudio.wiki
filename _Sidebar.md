@@ -4,7 +4,6 @@ VTS Manual
 =====================
 - [[Home]]
 - [[Plugins]]
-- [[Joining the Beta]]
 
 ### [[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/usagi_icon_small_w.png|height=36px|width=30px]] Contact
 - [Discord](https://discord.gg/VTubeStudio)
@@ -19,6 +18,7 @@ VTS Manual
 - [Preparing your model for VTube Studio](https://github.com/DenchiSoft/VTubeStudio/wiki/Loading-your-own-Models)
 - [Where to get models?](https://github.com/DenchiSoft/VTubeStudio/wiki/Models)
 - [[Restore old VTS Versions]]
+- [[Joining the Beta]]
 
 ### [[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/usagi_icon_small_w.png|height=36px|width=30px]] Tutorials
 - [Controlling multiple models with one device](https://github.com/DenchiSoft/VTubeStudio/wiki/Controlling-multiple-models-with-one-Webcam-or-iPhone-Android-device)
