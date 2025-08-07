@@ -30,6 +30,14 @@ For example, you can do [ArtMesh recoloring](https://github.com/DenchiSoft/VTube
 
 [[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/layer_groups_2.png|alt="Using layer groups for ArtMesh recoloring"]]
 
+## Setting up layer groups for Live2D items
+
+When you load a Live2D model as Live2D item, all its groups will be carried over into the item as expected.
+
+However, you can also create layer groups directly in the Live2D item. Just **long-click** it (press-and-hold) to open its **item settings**, then choose *"Set up layer groups"*.
+
+[[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/layer_groups_item.png|alt="Setting up layer groups for Live2D items"]]
+
 ## ArtMesh UserData Tags
 
 Another way to bulk-select layers is by using **UserData tags**.
