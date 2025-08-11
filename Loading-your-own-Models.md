@@ -16,7 +16,7 @@ When you’re done with your model, export it via **File → Export For Runtime 
 
 Make sure to choose the following settings:
 
-* "Export Version" set to "SDK 3.0" or "SDK 3.3" or "SDK 4.0" (recommended).
+* "Export Version" set to "SDK 3.0", "SDK 3.3", "SDK 4.0", "SDK 5.0" or newer. Beta SDK versions may not be supported, so be careful.
 * "Export Physics settings file (physics3.json)". If you don’t to this, your model will not have physics. Always export your physics file like this and never independently from the model, as this is the only way to make sure the physics file is "registered" with the model (in the .model3.json
 file) so it’s usable by VTube Studio. If no physics file is registered, VTube Studio will use the first one it finds in the model folder.
 * Export Types: SDK
