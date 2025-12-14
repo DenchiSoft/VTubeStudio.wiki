@@ -1,4 +1,4 @@
-### ⚠️ CURRENTLY ONLY AVAILABLE ON THE BETA BRANCH ⚠️ 
+### ⚠️ CURRENTLY ONLY AVAILABLE ON THE [BETA BRANCH](https://github.com/DenchiSoft/VTubeStudio/wiki/Joining-the-Beta) ⚠️ 
 
 
 
