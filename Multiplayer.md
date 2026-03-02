@@ -172,7 +172,7 @@ Please report any bugs in the VTube Studio Discord: https://discord.gg/VTubeStud
 
 You can also activate **detailed logging** in the collab settings. But only turn this on if you are trying to figure out issues, as this will print a lot of details into the logs at fast speed, which may slow down the app or lead to large log sizes.
 
-[[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/vnet/vnet_manual_order.jpg|width=700px]]
+[[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/vnet/detailed_log_c_e.jpg|width=700px]]
 
 ## Why do I sometimes get disconnected from a collab?
 
