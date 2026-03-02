@@ -25,7 +25,7 @@ You can buy it here: https://store.steampowered.com/app/2384550
 
 ## How do I host/join a session?
 
-There are two new buttons in the main menu:
+There are two buttons in the main menu:
 * **[LEFT]: Collab Setup**
   * Use this for setting up or joining the collab. Will show private details such as Steam names, Steam IDs and Steam profile pictures.
 * **[RIGHT]: Collab Control**
@@ -168,9 +168,11 @@ If the game uses the steam `"Invite to game"` feature, make sure you start the g
 
 ## Something broke! What do I do?
 
-Please remember that this feature is very new. There may be some bugs in the initial version.
-
 Please report any bugs in the VTube Studio Discord: https://discord.gg/VTubeStudio  :heart:
+
+You can also activate **detailed logging** in the collab settings. But only turn this on if you are trying to figure out issues, as this will print a lot of details into the logs at fast speed, which may slow down the app or lead to large log sizes.
+
+[[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/vnet/vnet_manual_order.jpg|width=700px]]
 
 ## Why do I sometimes get disconnected from a collab?
 
