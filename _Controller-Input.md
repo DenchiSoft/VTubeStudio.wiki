@@ -1,6 +1,6 @@
 # Controller Input
 
-VTube Studio supports game controller input on the desktop (Steam) version. You can use a controller to drive **tracking parameters** on your Live2D model (for example, tilting the model when you press a button) and to **trigger hotkeys** (for example, toggling an expression when you press a face button).
+VTube Studio supports game controller input on the desktop (Steam) version. You can use a controller to drive **tracking parameters** on your Live2D model (for example to animate a Live2D controller your model is holding) and to **trigger hotkeys** (for example, toggling an expression when you press a button on the controller).
 
 ⚠️ **Important:** If your controller doesn't show up in VTube Studio or doesn't receive input, try [turning off Steam Input for VTube Studio](https://github.com/DenchiSoft/VTubeStudio/wiki/Controller-Input#steam-controller-input).
 
