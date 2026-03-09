@@ -173,9 +173,9 @@ These parameters are only available when a **DualShock 4** or **DualSense** cont
 | `ControllerTouchPadFingerLeftY` | 0.0 to 1.0 | Left finger Y position on touchpad |
 | `ControllerTouchPadFingerRightX` | 0.0 to 1.0 | Right finger X position on touchpad |
 | `ControllerTouchPadFingerRightY` | 0.0 to 1.0 | Right finger Y position on touchpad |
-| `ControllerOrientationX` | varies | Controller orientation X (Euler angle, pitch) |
-| `ControllerOrientationY` | varies | Controller orientation Y (Euler angle, yaw) |
-| `ControllerOrientationZ` | varies | Controller orientation Z (Euler angle, roll) |
+| `ControllerOrientationX` | -60.0 to 60.0 | Controller orientation X (Euler angle, yaw) |
+| `ControllerOrientationY` | -60.0 to 60.0 | Controller orientation Y (Euler angle, pitch) |
+| `ControllerOrientationZ` | -60.0 to 60.0| Controller orientation Z (Euler angle, roll) |
 
 ## Extended DualShock 4 / DualSense Support
 
