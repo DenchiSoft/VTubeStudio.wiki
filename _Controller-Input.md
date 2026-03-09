@@ -51,7 +51,7 @@ For these controllers, you can run the controller button setup ("Button Config")
 To run the setup:
 
 1. Make sure a **specific controller** is selected in the dropdown.
-2. Click **"Start Setup"**.
+2. Click **"Button Config"**.
 3. VTube Studio will walk you through each input one at a time. The on-screen controller model will highlight which button or axis to press.
 4. **Press the corresponding button/axis** on your physical controller, or click **"Skip"** to skip that input.
 5. Once all inputs have been mapped, the setup is complete and your mapping is saved automatically.
