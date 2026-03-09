@@ -203,7 +203,7 @@ Because the gyroscope can drift over time, you may need to **reset the orientati
 There are two ways to reset the orientation:
 
 1. **Click the "Reset Orientation" button** in the Controller Widget.
-2. **Hold a button combination on the controller:** Press and hold **L1 + R1 + L2 + R2 + Triangle** for about 1 second. The controller will vibrate briefly to confirm the reset.
+2. **Hold a button combination on the controller:** Press and hold **L1 + R1 + L2 + R2 + Triangle** for about 2 seconds. The controller will vibrate briefly to confirm the reset.
 
 After resetting, the controller's current position becomes the new "zero" orientation.
 
