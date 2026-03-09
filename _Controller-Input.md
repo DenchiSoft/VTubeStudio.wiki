@@ -4,7 +4,7 @@ VTube Studio supports game controller input on the desktop (Steam) version. You 
 
 ⚠️ **Important:** If your controller doesn't show up in VTube Studio or doesn't receive input, try [turning off Steam Input for VTube Studio](https://github.com/DenchiSoft/VTubeStudio/wiki/Controller-Input#steam-controller-input).
 
-<!-- TODO: Add screenshot of controller widget here -->
+[[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/controller_widget.png]]
 
 ## Supported Controllers
 
@@ -25,6 +25,8 @@ VTube Studio uses [Rewired](https://guavaman.com/projects/rewired/) for controll
 The Controller Widget shows a **live visualization** of your controller. As you press buttons, move sticks, or pull triggers, the corresponding elements on the on-screen controller model will animate in real time.
 
 From the Controller Widget, you can also select which controller to use and view a detailed list of all supported controller parameters with their current values.
+
+<img src="https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/controller_use.gif" width="775" /> 
 
 ## Selecting a Controller
 
@@ -208,6 +210,8 @@ After resetting, the controller's current position becomes the new "zero" orient
 ---
 
 ## Steam Controller Input
+
+[[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/controller_steam_input.png]]
 
 VTube Studio is launched through Steam, and Steam has its own **controller input system (Steam Input)** that can intercept and remap controller signals before they reach the application. In some cases, this can interfere with VTube Studio's controller detection or cause buttons to be mapped incorrectly.
 
