@@ -46,7 +46,7 @@ If a selected controller is **disconnected**, a warning indicator will appear on
 
 Most controllers should just work correctly in VTube Studio without any special setup. However, some lesser known controllers may not work out of the box.
 
-For these controllers, you can run the "Controller Button Setup", which will let you manually set up button mappings in VTube Studio.
+For these controllers, you can run the controller button setup ("Button Config"), which will let you manually set up button mappings in VTube Studio. This makes it possible to use almost all controllers in the app.
 
 To run the setup:
 
