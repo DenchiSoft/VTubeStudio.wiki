@@ -68,7 +68,7 @@ Your controller mappings are stored in the file `vts_controller_settings.json` i
 
 Controller buttons can be used as **hotkey triggers**, just like keyboard keys. You can assign controller inputs to any hotkey in the hotkey settings, or even combine them with keyboard keys.
 
-When setting up a hotkey, controller inputs will appear in the key binding list alongside keyboard keys. The following controller inputs can be used as hotkey triggers:
+When setting up a hotkey, controller inputs will appear in the key binding list alongside keyboard keys. All controller button inputs directional stick inputs can be used as hotkey triggers.
 
 On **DualShock 4** and **DualSense** controllers, touchpad swipe gestures can also trigger hotkeys:
 
@@ -79,15 +79,15 @@ On **DualShock 4** and **DualSense** controllers, touchpad swipe gestures can al
 | Swipe Up | Swipe up on the touchpad |
 | Swipe Down | Swipe down on the touchpad |
 
-Swipe detection uses a directional threshold. The swipe must be clearly horizontal or vertical (not diagonal) to register. Once a swipe direction is locked in for a given finger touch, it stays active until the finger is lifted.
+> Swipe detection uses a directional threshold. The swipe must be clearly horizontal or vertical (not diagonal) to register. Once a swipe direction is locked in for a given finger touch, it stays active until the finger is lifted.
 
 ---
 
 ## Controller Parameters
 
-When a controller is active, VTube Studio provides a set of **tracking parameters** that you can map to your Live2D model, just like face tracking parameters. These update every frame based on the current controller state.
+When a controller is active, VTube Studio provides a set of **tracking parameters** that you can map to your Live2D model parameters, just like face tracking parameters. These update every frame based on the current controller state.
 
-You can view all parameter values live by clicking the **"Show Parameters"** button in the Controller Widget. This opens a floating text panel showing every parameter and its current value in real time.
+You can view all parameter values live by clicking the **"Show Parameter List"** button in the Controller Widget. This opens a floating text panel showing every parameter and its current value in real time.
 
 ### Sticks
 
