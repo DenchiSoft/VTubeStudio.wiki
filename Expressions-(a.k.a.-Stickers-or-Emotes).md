@@ -17,6 +17,8 @@ Saving a new expression will create an `.exp3.json` file in your model's directo
 
 [[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/expression_editor_3_b.png]]
 
+The folders you can see there are the same folders you (or your rigger) set up in the _Live2D Cubism Editor_. They are only available if the `.cdi3.json` file was exported with the model.
+
 _Note:_ Alternatively, expressions can be created using the **Live2D Cubism Viewer**. You can download it for free as part of the Live2D Cubism Editor: https://www.live2d.com/en/download/ 
 
 ## Using Expressions
