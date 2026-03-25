@@ -19,6 +19,10 @@ Saving a new expression will create an `.exp3.json` file in your model's directo
 
 The folders you can see there are the same folders you (or your rigger) set up in the _Live2D Cubism Editor_. They are only available if the `.cdi3.json` file was exported with the model.
 
+When creating or editing an expression, there is a **"Model Customization Expression"** toggle. Expressions marked this way are **not cleared** when the **"Clear all Expressions"** hotkey is triggered. They are shown with a ⭐ in the expression list and should be used for Expressions that customize customizable models.
+
+Use this for expressions that represent your personal model configuration (e.g. chosen hair color, outfit, accessories) that should persist even when all other expressions are reset.
+
 _Note:_ Alternatively, expressions can be created using the **Live2D Cubism Viewer**. You can download it for free as part of the Live2D Cubism Editor: https://www.live2d.com/en/download/ 
 
 ## Using Expressions
@@ -76,4 +80,39 @@ More on this in the chapter:
 
 ## Model Parameter Customization and Localization
 
-TODO
+The Expression Editor lets model riggers customize how parameters and folders are displayed. This is especially useful for **customizable models/assets** that are sold or shared.
+
+[[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/expression_editor_custom_1.png]]
+
+### Localizing Parameter and Folder Names
+
+You can provide **translated names** for parameters and folders in up to **10 languages**. To set this up:
+
+1. Open the Expression Editor and click the **language selector button**.
+2. Select **"Configure Languages"** at the bottom of the list. This will show a ✏️ (edit) button on each parameter and folder.
+3. Click the ✏️ button on any item to open the **editor widget** where you can add/remove languages and enter translated names.
+
+When a user opens the Expression Editor, VTube Studio will automatically try to show parameter names in their selected VTS language (if available for that model). Users can also manually pick a different language at any time.
+
+All localization data is saved in the model file, so it stays with the model when you share it.
+
+### Hiding Parameters and Folders
+
+In the editor widget, each parameter and folder has a **"Hide in list"** toggle. Hidden items will not show up in the Expression Editor unless the user enables the **"Show All"** toggle. This is useful for hiding internal or tracking parameters that users of your model/asset don't need to see in the Expression Editor.
+
+Hiding a **folder** will hide all of its parameters.
+
+### Folder Icons
+
+For folders, you can set a **custom icon** by clicking **"Select Icon"** in the editor widget. The icon must be a `.png` file in the model's folder, at most **128x128 pixels** and **100 KB**.
+
+### Spacing
+
+For individual parameters, you can enable **"Add space after"** in the editor widget to insert a small visual gap below that parameter, helping group related items together.
+
+### Model Customization Expressions
+
+When creating or editing an expression, there is a **"Model Customization Expression"** toggle. Expressions marked this way are **not cleared** when the **"Clear all Expressions"** hotkey is triggered. They are shown with a ⭐ in the expression list and should be used for Expressions that customize customizable models.
+
+Use this for expressions that represent your personal model configuration (e.g. chosen hair color, outfit, accessories) that should persist even when all other expressions are reset.
+
