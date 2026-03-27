@@ -1,7 +1,3 @@
-### ⚠️ CURRENTLY ONLY AVAILABLE ON THE [BETA BRANCH](https://github.com/DenchiSoft/VTubeStudio/wiki/Joining-the-Beta) ⚠️ 
-
-
-
 You can set up **layer/ArtMesh groups** for your models. These groups can contain an arbitrary number of layers/ArtMeshes and they can be used in other parts of the app, for example to [apply functionality to all of the contained layers/ArtMeshes](https://github.com/DenchiSoft/VTubeStudio/wiki/Add-Special-ArtMesh-Functionality) at the same time.
 
 This page will use the word "layer" when referring to ArtMeshes (technical name for the layers of Live2D models).
