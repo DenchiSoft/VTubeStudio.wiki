@@ -60,6 +60,7 @@ VTS Manual
 - [[Tobii Eye-Tracker]]
 - [Sony mocopi trackers](https://github.com/DenchiSoft/VTubeStudio/wiki/mocopi)
 - [[Hand-Tracking]]
+- [Controller-Tracking](https://github.com/DenchiSoft/VTubeStudio/wiki/Controller-Input)
 - [[Lipsync]]
 - [[Item System]]
 - [[Live2D-Items]]
