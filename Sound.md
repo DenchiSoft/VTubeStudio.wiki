@@ -25,7 +25,7 @@ In the general settings tab, you can control the playback volume and global soun
 
 In the global sound settings (”Config” button), you can set things like the VBAN sender port (must match OBS, default is `6980`), VNet sound send/receive settings and more.
 
-![sfx_global.png.png](sfx_global.png.png)
+![sfx_global.png](sfx_global.png)
 
 There are **two ways** to get the sound into OBS. These two ways can also be used at the same time, if required.
 
@@ -154,7 +154,7 @@ When setting up **“Parameter Sound Triggers”** for a model or Live2D item, t
 
 When these are turned on, the sound effect will (also) get triggered when the model is loaded or unloaded as an item, regardless of the actual triggers.
 
-![sfx_trigger_spawn_iten.png](sfx_trigger_spawn_iten.png)
+![sfx_trigger_spawn_item.png](sfx_trigger_spawn_item.png)
 
 ## Workshop Support
 
