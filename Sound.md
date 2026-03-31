@@ -148,6 +148,20 @@ When a sound effect file is played, all these volumes are multiplied together an
 
 You can also modify the volume of sounds sent/received via VNet in the VNet settings.
 
+## Spatial Audio
+
+Spatial audio adjusts sound based on your item or model's on-screen size and horizontal position.
+
+### Volume by Size
+
+Maps the model's scale to a volume multiplier between `0%` and `100%`. You set a **min** and **max** size: at min size, volume is `0%`, at max size, volume is `100%`.
+
+### Pan by X Position
+
+Shifts stereo panning based on the model's horizontal screen position. You set a **min** and **max** X position: at min, pan is `-1` (left), at max, pan is `+1` (right).
+
+> Both features are independent. If neither is enabled, sounds play at full volume with centered panning. If no model is loaded, spatial audio has no effect.
+
 ## Item Load/Unload Sound Effects
 
 When setting up **“Parameter Sound Triggers”** for a model or Live2D item, there are two special settings called **“Item load sound”** and **“Item delete sound”**.
