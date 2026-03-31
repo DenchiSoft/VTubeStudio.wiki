@@ -49,6 +49,7 @@ VTS Manual
 - [[VTS Model Settings]]
 - [[VTube Studio Model File]]
 - [[Visual Effects]]
+- [Sound Effects](https://github.com/DenchiSoft/VTubeStudio/wiki/Sound)
 - [[Twitch Interaction]]
 - [[Twitch Hotkey Triggers]]
 - [[Spout2 Background]]
