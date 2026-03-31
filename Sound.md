@@ -31,6 +31,8 @@ There are **two ways** to get the sound into OBS. These two ways can also be use
 
 The two ways are:
 
+### Normal desktop audio playback
+
 - 1️⃣ Normal desktop audio playback through VTS:
     - Turn on the **“Play in VTS”** toggle.
     - You will hear the sound played by VTS, so you will hear it in your headphones.
@@ -38,6 +40,8 @@ The two ways are:
     - On **Windows 10/11**, you can also select VTS to send the sound to a specific audio output device, like a [virtual audio cable](https://vb-audio.com/Cable/), which you can then select as audio input in OBS. That way, you will not hear the VTS audio playback in your headphones. This can be set up in the Windows “Volume mixer” settings.
 
 [[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/sfx_volume_mixer.png]]
+
+### Send audio directly into OBS via VBAN
 
 - 2️⃣ Send audio directly into OBS via [VBAN](https://obsproject.com/forum/resources/vban-audio.1623/):
     - Turn on the **“Send to OBS”** toggle.
