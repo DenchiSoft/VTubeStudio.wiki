@@ -1,4 +1,4 @@
-# VTube Studio - Sound Effects - SFX
+# Sound Effects - SFX
 
 You can add sound effects to your models and Live2D items in VTube Studio.
 
