@@ -33,7 +33,7 @@ The two ways are:
 
 ### Normal desktop audio playback
 
-- 1️⃣ Normal desktop audio playback through VTS:
+- Normal desktop audio playback through VTS:
     - Turn on the **“Play in VTS”** toggle.
     - You will hear the sound played by VTS, so you will hear it in your headphones.
     - You can then use an **“Application Audio Capture”** source, **“Desktop Audio”** or **“Audio Output Capture”** to receive the sound in OBS.
@@ -43,7 +43,7 @@ The two ways are:
 
 ### Send audio directly into OBS via VBAN
 
-- 2️⃣ Send audio directly into OBS via [VBAN](https://obsproject.com/forum/resources/vban-audio.1623/):
+- Send audio directly into OBS via [VBAN](https://obsproject.com/forum/resources/vban-audio.1623/):
     - Turn on the **“Send to OBS”** toggle.
     - VTS will now directly send sound data to OBS over your local network via VBAN without playing it through OBS. It works in a similar way as Spout2, just for audio. This is the recommended way.
     - To receive sound in OBS, you need to install the [OBS VBAN Plugin](https://obsproject.com/forum/resources/vban-audio.1623/).
