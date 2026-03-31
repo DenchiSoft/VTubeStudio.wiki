@@ -25,7 +25,7 @@ In the general settings tab, you can control the playback volume and global soun
 
 In the global sound settings (”Config” button), you can set things like the VBAN sender port (must match OBS, default is `6980`), VNet sound send/receive settings and more.
 
-![sfx_global.png](sfx_global.png)
+[[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/sfx_global.png]]
 
 There are **two ways** to get the sound into OBS. These two ways can also be used at the same time, if required.
 
@@ -37,7 +37,7 @@ The two ways are:
     - You can then use an **“Application Audio Capture”** source, **“Desktop Audio”** or **“Audio Output Capture”** to receive the sound in OBS.
     - On **Windows 10/11**, you can also select VTS to send the sound to a specific audio output device, like a [virtual audio cable](https://vb-audio.com/Cable/), which you can then select as audio input in OBS. That way, you will not hear the VTS audio playback in your headphones. This can be set up in the Windows “Volume mixer” settings.
 
-![sfx_volume_mixer.png](sfx_volume_mixer.png)
+[[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/sfx_volume_mixer.png]]
 
 - 2️⃣ Send audio directly into OBS via [VBAN](https://obsproject.com/forum/resources/vban-audio.1623/):
     - Turn on the **“Send to OBS”** toggle.
@@ -48,13 +48,13 @@ The two ways are:
     - Make sure the receiver port in the VBAN Audio Source is set to `6980`. IP can be empty.
     - Optionally, you can also set a sound stream name filter here. VTube Studio sends sound data with the stream name `VTubeStudio` (case-sensitive) for the first VTube Studio instance. If you start VTS multiple times, subsequent instances will use the stream names `VTubeStudio2`, `VTubeStudio3`, and so on. Leaving the stream name filter empty will make OBS receive sound from all VTS instances.
 
-![sfx_source_a.png](sfx_source_a.png)
+[[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/sfx_source_a.png]]
 
 ## Sound Hotkeys
 
 VTS can play sound effects when a hotkey is activated. This works for all hotkey types.
 
-![sfx_hotkey_a.png](sfx_hotkey_a.png)
+[[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/sfx_hotkey_a.png]]
 
 This supports setting sound parameters like delays, volume, pitch and more. You can also set ranges for all sound parameters, so a random value within that range is used. This makes it sound slightly differently every time, which feels more natural.
 
@@ -64,7 +64,7 @@ Also, one hotkey can play up to 10 different sound effects, each with their own 
 
 This is useful for when you have an animation hotkey that should play multiple sounds at different times in the animation.
 
-![sfx_hotkey_b.png](sfx_hotkey_b.png)
+[[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/sfx_hotkey_b.png]]
 
 ## Parameter Sound Triggers
 
@@ -76,7 +76,7 @@ That way, you can create dynamic sounds for your model, like a ringing sound whe
 
 It is also possible to automatically modify sound playback parameters such as volume and pitch depending on how fast the parameter moves.
 
-![sfx_param_trigger.png](sfx_param_trigger.png)
+[[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/sfx_param_trigger.png]]
 
 The following triggers can be set up (max. two of each):
 
@@ -133,7 +133,7 @@ You can set them up normally by loading a model, setting everything up and then 
 
 Or alternatively, you can open the Item Settings for a Live2D item (by *long-clicking* it) and select **“Parameter Sound Triggers”** to directly set up parameter sound triggers for a loaded Live2D item.
 
-![sfx_item_param.png](sfx_item_param.png)
+[[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/sfx_item_param.png]]
 
 ## Volume Handling
 
@@ -154,7 +154,7 @@ When setting up **“Parameter Sound Triggers”** for a model or Live2D item, t
 
 When these are turned on, the sound effect will (also) get triggered when the model is loaded or unloaded as an item, regardless of the actual triggers.
 
-![sfx_trigger_spawn_item.png](sfx_trigger_spawn_item.png)
+[[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/sfx_trigger_spawn_item.png]]
 
 ## Workshop Support
 
