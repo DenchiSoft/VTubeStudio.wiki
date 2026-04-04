@@ -1,5 +1,3 @@
-# Read-Only Model Files
-
 VTube Studio needs write access to your model's `.vtube.json` file to save configuration changes such as parameter settings, hotkeys, expressions, and model position.
 
 If the file is **read-only**, VTS will still load the model but **will not be able to save any changes** you make.
