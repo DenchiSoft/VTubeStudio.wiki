@@ -76,6 +76,8 @@ You can **automatically stop sound effects** when the hotkey is deactivated with
 * Load/Unload VFX Preset
 * Load/Unload Item Scene
 
+> **Note:** This only works when the hotkey is explicitly toggled off. Manually deleting all items in an item scene or loading a different VFX preset will not turn the sound off.
+
 ## Parameter Sound Triggers
 
 VTS can automatically play sounds when parameters are moving, depending on their value or parameter speed.
