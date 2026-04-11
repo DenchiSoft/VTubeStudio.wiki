@@ -70,6 +70,12 @@ This is useful for when you have an animation hotkey that should play multiple s
 
 [[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/sfx_hotkey_b.png]]
 
+You can **automatically stop sound effects** when the hotkey is deactivated with an optional fade-out time. This is only available for the following hotkey types:
+
+* Expression On/Off
+* Load/Unload VFX Preset
+* Load/Unload Item Scene
+
 ## Parameter Sound Triggers
 
 VTS can automatically play sounds when parameters are moving, depending on their value or parameter speed.
