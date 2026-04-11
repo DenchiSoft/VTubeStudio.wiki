@@ -182,6 +182,10 @@ When these are turned on, the sound effect will (also) get triggered when the mo
 
 [[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/sfx_trigger_spawn_item.png]]
 
+## Toggle Model Volume Hotkeys
+
+You can use a hotkey of the type `Toggle Model Volume` to toggle the volume of a model or Live2D item on/off. The "on" volume can be set anywhere between 0 and 100.
+
 ## Workshop Support
 
 Live2D items/models with sounds are fully supported by the Steam Workshop. You can share and download models and items that include sound effects.
