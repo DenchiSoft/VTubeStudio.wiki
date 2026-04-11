@@ -160,6 +160,10 @@ When a sound effect file is played, all these volumes are multiplied together an
 
 You can also modify the volume of sounds sent/received via VNet in the VNet settings.
 
+## Toggle Model Volume Hotkeys
+
+You can use a hotkey of the type `Toggle Model Volume` to toggle the volume of a model or Live2D item on/off. The "on" volume can be set anywhere between 0 and 100.
+
 ## Spatial Audio
 
 Spatial audio adjusts sound based on your item or model's on-screen size and horizontal position.
@@ -181,10 +185,6 @@ When setting up **“Parameter Sound Triggers”** for a model or Live2D item, t
 When these are turned on, the sound effect will (also) get triggered when the model is loaded or unloaded as an item, regardless of the actual triggers.
 
 [[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/sfx_trigger_spawn_item.png]]
-
-## Toggle Model Volume Hotkeys
-
-You can use a hotkey of the type `Toggle Model Volume` to toggle the volume of a model or Live2D item on/off. The "on" volume can be set anywhere between 0 and 100.
 
 ## Workshop Support
 
