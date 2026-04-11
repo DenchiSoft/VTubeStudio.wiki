@@ -190,6 +190,10 @@ Various actions can be triggered by hotkeys:
   * Only available on Windows/MacOS. Load a ["Visual Effects / VFX"](https://github.com/DenchiSoft/VTubeStudio/wiki/Visual-Effects) preset.
 * **Live2D Editor API Parameter Sync On/Off**
   * Only available on Windows/MacOS. Turns the Live2D Editor API parameter sync on/off. For more info, see ["Live2D Cubism Editor Communication"](https://github.com/DenchiSoft/VTubeStudio/wiki/Live2D-Cubism-Editor-Communication).
+* **Trigger Web Item Action**
+  * Only available on Windows/MacOS. Lets you trigger actions for [Web-Items](https://github.com/DenchiSoft/VTubeStudio/wiki/Web-Items), such as deleting them, spawning a new one or toggling their audio on/off.
+* **Toggle Model Volume**
+  * Only available on Windows/MacOS. Toggles volume for the main model or a Live2D Item on/off. For more info, see ["Sound Effects / SFX"](https://github.com/DenchiSoft/VTubeStudio/wiki/Sound).
 
 
 For animations and expressions, there are a few extra settings you can use to customize fade times and animation playback behavior. For example, you can stop animations/expressions after a certain number of seconds or once the button is let go.
