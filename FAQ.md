@@ -246,6 +246,11 @@ If you check the Windows Event Monitor, you may see it showing `error 0xc0000005
 
 In some cases, this can be fixed by modifying BIOS settings. For a full list of things you can try, check [this page](https://github.com/DenchiSoft/VTubeStudio/wiki/VTS-Crash-Issue-0xC0000005).
 
+
+## My model doesn't load because VTS says it is read-only
+
+If you're getting an error when loading a model or Live2D item that says the model is **read-only**, please check out the [Read-Only Model File](https://github.com/DenchiSoft/VTubeStudio/wiki/Read-Only-Model-File) page.
+
 ## Does VTube Studio store/record any personal data?
 
 **No.**
