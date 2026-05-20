@@ -42,6 +42,8 @@ The following Twitch Triggers are currently supported:
   * Used bits within the configured range will trigger the hotkey.
 * **Twitch Redeems** 
   * Any user using the configured channel point redeem will trigger the hotkey.
+* **Twitch Power-ups** 
+  * Any user using the configured custom power-up (costs bits) will trigger the hotkey.
 * **Chat Commands**  a restrict
   * Any of the commands in the list (space-separated) will trigger the hotkey.
   * You can restrict these chat commands to certain users, such as only you, VIPs, subscribers, mods, etc., or any combination of them.
