@@ -116,3 +116,8 @@ When creating or editing an expression, there is a **"Model Customization Expres
 
 Use this for expressions that represent your personal model configuration (e.g. chosen hair color, outfit, accessories) that should persist even when all other expressions are reset.
 
+## Expression Groups
+
+Currently only available on the [public beta branch](https://github.com/DenchiSoft/VTubeStudio/wiki/Joining-the-Beta). Expression Groups allow you to group Expressions so when one Expression in the group is activated, all others are deactivated.
+
+**Usage example:** If you have multiple hotkeys that turn on different hats using Expressions, you could add them to the same **Expression Group** to make sure only one hat Expression is active at any time.
