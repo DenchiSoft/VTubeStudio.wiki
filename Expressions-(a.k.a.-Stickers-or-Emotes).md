@@ -118,6 +118,23 @@ Use this for expressions that represent your personal model configuration (e.g. 
 
 ## Expression Groups
 
-Currently only available on the [public beta branch](https://github.com/DenchiSoft/VTubeStudio/wiki/Joining-the-Beta). Expression Groups allow you to group Expressions so when one Expression in the group is activated, all others are deactivated.
+⚠️ **Expression Groups** are currently only available on the [public beta branch](https://github.com/DenchiSoft/VTubeStudio/wiki/Joining-the-Beta). ⚠️
+
+ Expression Groups allow you to group Expressions so when one Expression in the group is activated, all others are deactivated.
 
 **Usage example:** If you have multiple hotkeys that turn on different hats using Expressions, you could add them to the same **Expression Group** to make sure only one hat Expression is active at any time.
+
+To create an **Expression Group** go to the **Hotkey Settings** tab for your model and click **Expression Editor**, then select **Manage Expression Groups**. For items, you can access the **Expression Group Editor** (in the [item settings](https://github.com/DenchiSoft/VTubeStudio/wiki/Between-Layer-Item-Pinning)), so you can set up expressions groups directly and easily for your loaded items.
+
+[[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/expression_groups_menu.png]]
+
+After **creating a new expression group** or choosing to **edit an existing one**, you'll see this menu:
+
+[[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/expression_groups_main.png]]
+
+asdf
+
+
+
+
+
