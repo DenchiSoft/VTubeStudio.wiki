@@ -137,7 +137,7 @@ When setting up or modifying an expression group, the following options are avai
 1. Every group has a name and can be turned on/off. Expression groups that are turned off are ignored.
 2. Toggling an expression adds/removes it from the group. The circle next to it shows whether that expression is currently active on your model (filled = active)
 3. You can mark Expressions as **"Inverted"** so they are treated in reverse by the Group: they count as **activated while turned off** and as **deactivated while turned on**. This is useful for expressions that show something by being turned off. For example, a **"Hat Off"** expression on a model that wears a hat by default.
-4. **Explain Fade:** If an expression is part of an expression group, the fade time will be taken from the group.
+4. **Fade Time:** If an expression is part of an expression group, the fade time will be taken from the group. If the expression is activated by a hotkey that has a different fade time, that time is ignored.
 
 
 
