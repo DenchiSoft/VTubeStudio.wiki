@@ -135,11 +135,14 @@ After creating a **new expression group** or choosing to **edit an existing one*
 When setting up or modifying an expression group, the following options are available:
 
 1. Every group has a name and can be turned on/off. Expression groups that are turned off are ignored.
-2. Toggling an expression adds/removes it from the group. The circle next to it shows whether that expression is currently active on your model (filled = active)
-3. You can mark Expressions as **"Inverted"** so they are treated in reverse by the Group: they count as **activated while turned off** and as **deactivated while turned on**. This is useful for expressions that show something by being turned off. For example, a **"Hat Off"** expression on a model that wears a hat by default.
+2. Toggling an expression in this list adds/removes it from the group. The circle next to the expression name shows whether that expression is currently active on your model (filled circle = active)
+3. You can mark Expressions as **"Inverted"** so they are treated in reverse by the Group: they count as **activated while turned off** and as **deactivated while turned on**. This is useful for expressions that show something by being turned off. For example, a **"Hat Off"** expression on a model that wears a hat by default. You can mix regular and inverted expressions in the same group without issues.
 4. **Fade Time:** If an expression is part of an expression group, the fade time will be taken from the group. If the expression is activated by a hotkey that has a different fade time, that time is ignored.
 
-
+[[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/hint_top.png]]
+[[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/bunny_point.png|alt="Important Point!!"|height=59px|width=189px]]<br/>
+One expression can be part of multiple groups, but it is recommended to be careful with this since it can lead to complex setups.
+[[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/hint_bottom.png]]
 
 
 
