@@ -3,10 +3,9 @@ You can use [Sony mocopi trackers](https://www.bhphotovideo.com/c/product/179469
 
 ***
 
-### This page is available in Japanese and Chinese here:
+### This page is available in Japanese here:
 
-* Japanses tutorial：https://sony.co.jp/en/Products/mocopi-dev/jp/documents/VTubeStudio/mocopi_VTubeStudio_HowTo.html
-* Chinese tutorial：https://sony.co.jp/en/Products/mocopi-dev/zh-cn/documents/VTubeStudio/mocopi_VTubeStudio_HowTo.html
+**Japanses tutorial:** https://xyn.sony.net/ja/developer/technical/mocopi/mocopi_vtubestudio_howto
 
 
 ***
