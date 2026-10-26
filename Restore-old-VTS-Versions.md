@@ -1,3 +1,6 @@
+⚠️ **Old versions may have serious bugs and security issues. It is not recommended to stay on old versions for a long time. Please make sure to always update as soon as you can to get the latest features and security fixes** ⚠️ 
+
+-------
 
 Starting **June 2023**, you are able to restore old versions of VTube Studio on Steam (macOS and Windows).
 
