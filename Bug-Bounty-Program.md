@@ -259,7 +259,7 @@ Thank you to the researchers who have helped make VTube Studio safer! 💛
 
 | Researcher | Year | Finding |
 | --- | --- | --- |
-| foxirain (Taegu Ha) | 2026 | Filled after release |
+| Taegu Ha (@foxirain) | 2026 | Filled after release |
 | Arpe | 2026 | Filled after release |
 | SH | 2026 | Filled after release |
 
