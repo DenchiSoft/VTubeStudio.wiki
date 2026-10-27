@@ -254,6 +254,7 @@ You have permission to research VTS within these boundaries:
 ---
 
 ## Security Hall of Fame 🏆 
+<a name="security-hall-of-fame"></a>
 
 Thank you to the researchers who have helped make VTube Studio safer! 💛
 
