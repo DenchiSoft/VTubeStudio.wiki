@@ -6,6 +6,8 @@
 > Due to a significant increase in low-quality and unverified reports, including entirely AI-generated submissions, this program's scope and reporting requirements have been updated. This helps keep the program manageable and allows me to focus on genuine security issues.
 >
 > **AI-assisted research is absolutely welcome**, but you must personally verify your findings and provide a reproducible PoC demonstrating actual security impact. Speculative reports or submissions that do not meet the requirements may be ignored without a response. Thank you to everyone submitting carefully tested, actionable reports.
+>
+> **⚠️ IMPORTANT ⚠️  AI-assisted research is welcome, but unverified AI output is not. You must personally understand the issue and reproduce it before submitting a report. Please do not simply forward your AI agent's findings. I will not reply to reports that clearly have not been understood or verified by the person submitting them.**
 
 ### Table of Contents
 
