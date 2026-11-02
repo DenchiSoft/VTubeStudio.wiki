@@ -22,7 +22,7 @@ VTube Studio can receive and use mocopi data on **Windows** and **macOS**.
 
 The Sony mocopi team has provided an example Live2D model that is set up for VTube Studio and ready to use with all supported mocopi parameters. If you want to try out mocopi functionality or see an example model as reference for your own model, you can download it for free here:
 
-https://www.sony.co.jp/en/Products/mocopi-dev/en/downloads/DownloadInfo.html#RAYNOS
+https://xyn.sony.net/en/developer/downloads/mocopi#RAYNOS
 
 The file to download is `RAYNOS-chan-avatar_for_VTubeStudio_v1.0.0.zip​`
 
@@ -34,11 +34,11 @@ The first step is to set up your mocopi devices to send data to VTube Studio. Th
 
 * **mocopi iOS/Android app:** Runs on your smartphone and receives data from the mocopi trackers. Then sends that data to VTube Studio over your local network/Wifi.
   * **Free**.
-  * More info: https://www.sony.co.jp/en/Products/mocopi-dev/en/documents/ReceiverPlugin/SendData.html
+  * More info: https://xyn.sony.net/en/developer/setup/mocopi/senddata
 
 * **mocopi desktop PC app:** Runs directly on your PC and receives data from the mocopi trackers. The [Sony mocopi sensor data receiver](https://www.bhphotovideo.com/c/product/1878122-REG/sony_qmpr1_sensor_data_receiver_for.html) is required for this and has to be connected to your PC via USB. Also sends that data to VTube Studio over your local network (runs on same PC).
   * PC app requires **monthly subscription** to use USB sensor data receiver.
-  * More info: https://www.sony.co.jp/en/Products/mocopi-dev/en/documents/mocopiPC/HowTo_mocopiPC.html
+  * More info: https://xyn.sony.net/ja/support/mocopi-pc/howto-mocopipc
 
 Generally, the way to use those apps is the same: Connect your mocopi devices, then set up the connection to VTube Studio. For the connection to VTube Studio, check your IP and selected port on the mocopi configuration page in VTube Studio. Then, put that **IP** and **port** into the 3rd party connection configuration in the mocopi app.
 
