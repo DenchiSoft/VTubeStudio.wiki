@@ -38,7 +38,7 @@ The first step is to set up your mocopi devices to send data to VTube Studio. Th
 
 * **mocopi desktop PC app:** Runs directly on your PC and receives data from the mocopi trackers. The [Sony mocopi sensor data receiver](https://www.bhphotovideo.com/c/product/1878122-REG/sony_qmpr1_sensor_data_receiver_for.html) is required for this and has to be connected to your PC via USB. Also sends that data to VTube Studio over your local network (runs on same PC).
   * PC app requires **monthly subscription** to use USB sensor data receiver.
-  * More info: https://xyn.sony.net/ja/support/mocopi-pc/howto-mocopipc
+  * More info: https://xyn.sony.net/en/support/mocopi-pc/howto-mocopipc
 
 Generally, the way to use those apps is the same: Connect your mocopi devices, then set up the connection to VTube Studio. For the connection to VTube Studio, check your IP and selected port on the mocopi configuration page in VTube Studio. Then, put that **IP** and **port** into the 3rd party connection configuration in the mocopi app.
 
