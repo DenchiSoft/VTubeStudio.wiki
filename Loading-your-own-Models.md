@@ -53,7 +53,12 @@ Take your model folder and put it in the "Live2DModels"-Folder in VTube Studio. 
 
 [[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/open_data_folder.png]]
 
-[[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/model_data_folder.png]]
+| Platform | Model location / import method |
+| :--- | :--- |
+| **iOS** | **Recommended (easiest):** In VTube Studio on your **Mac or Windows PC**, use the [**Send Model to Phone**](https://github.com/DenchiSoft/VTubeStudio/wiki/Loading-your-own-Models#getting-the-model-on-your-iphoneandroid) button with your iPhone/iPad connected via **Wi-Fi or USB**.<br><br>**Alternatively, use your device's file browser:** Open the `VTubeStudio` app data folder on your iPhone/iPad and copy your model folder into `Live2DModels`. You can copy files from your phone storage, iCloud, Dropbox, email, etc.<br><br>**Alternatively, use iTunes or Finder:** Open the **VTube Studio app data folder** on your iPhone/iPad using iTunes or Finder.<br>**1.** Copy the `Live2DModels` folder to your desktop.<br>**2.** Put your new model folder inside it.<br>**3.** Copy the `Live2DModels` folder back to your iPhone/iPad, overwriting the old folder. |
+| **Android** | **Recommended (easiest):** In VTube Studio on your **Mac or Windows PC**, use the [**Send Model to Phone**](https://github.com/DenchiSoft/VTubeStudio/wiki/Loading-your-own-Models#getting-the-model-on-your-iphoneandroid) button with your Android phone connected via **Wi-Fi or USB**. |
+| **macOS**<br>(Steam) | Put your models here: `<Steam-VtubeStudio.app-Path>/Contents/Resources/Data/StreamingAssets/Live2DModels` |
+| **Windows**<br>(Steam) | Put your models here: `<Steam-VTubeStudio.exe-Path>/Vtube Studio_Data/StreamingAssets/Live2DModels` |
 
 Now start VTube Studio. When the app is started, it automatically looks for new Live2D models and creates a VTube Studio Model (VTS Model, **\<Live2D-Model-Name\>.vtube.json**) in the same folder. This file is human-readable and contains all information about your VTube Studio model setup.
 
@@ -61,9 +66,9 @@ You should now be able to see your model in the model selection bar. If not, mak
 
 ## Getting the model on your iPhone/Android
 
-**Note:** You don't need to have the model on your smartphone if you just want to use the phone for tracking, but it can be nice for making short videos for Twitter/TikTok.
+**Note:** You don't need to have the model on your smartphone if you just want to use the phone for tracking, but it can be nice for making short videos for Twitter/TikTok/etc.
 
-You can use the methods described above to load the model onto your phone manually. However, VTube Studio now also has functionality to directly send your model from your PC/Mac to your smartphone. Just open the model in the PC/Mac app, connect your smartphone via WiFi or USB and press this button.
+You can use the methods described above to load the model onto your phone manually. However, VTube Studio also has functionality to directly send your model from your PC/Mac to your smartphone. This is the easiest/recommended way to put your model onto your phone. Just open the model in the PC/Mac app, connect your smartphone via WiFi or USB and press this button.
 
 If you already have the model on your smartphone, this will overwrite it.
 
