@@ -61,6 +61,10 @@ You can now place your character anywhere on screen by moving/scaling/rotating i
 
 Alternatively, you can use the **Virtual Webcam feature** or **NDI** in VTube Studio to create a webcam stream and then directly use that in apps like Zoom, Discord, etc. (see FAQ). 
 
+## Using Syphon for streaming to OBS with invisible UI on macOS (transparent background)
+
+TODO
+
 ## Using NDI for streaming to OBS with invisible UI (transparent background)
 
 It is recommended to use OBS "Game Capture" to record the VTS window. Alternatively, you can use the Virtual Webcam or Newtek NDI (Network Device Interface) to create a video stream that can be used as input for software such as OBS.
