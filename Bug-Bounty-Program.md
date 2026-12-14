@@ -137,7 +137,6 @@ The following are **known behaviors and not bounty-eligible**:
 - Receiving intended tracking data.
 - Injecting or manipulating tracking data.
 - Receiving models via the "send model to phone" functionality that were not requested.
-- "WordPress/website misconfigurations" or insecure passwords for beta pages on WordPress/Steam. Please do not contact me about this.
 
 > **Still in scope:** RCE or unauthorized access to sensitive information beyond the intended tracking functionality, subject to the other rules.
 
@@ -156,6 +155,11 @@ The following are **known behaviors and not bounty-eligible**:
 
 - **Denial of service:** Crashes, packet flooding, resource exhaustion and other denial-of-service effects are not bounty-eligible on their own. **A crash alone is not evidence of RCE.**
 - **Encrypted file transfers:** Uploading or downloading encrypted files from VNet servers is not bounty-eligible by itself. This does not exclude the unauthorized file enumeration/URL discovery listed above, decrypted model theft, or other demonstrated in-scope impact.
+
+### Related to Website/Steam
+
+- "WordPress/website misconfigurations" or insecure passwords for beta pages on WordPress. Please do not contact me about this.
+- Insecure beta passwords on Steam.
 
 ---
 
