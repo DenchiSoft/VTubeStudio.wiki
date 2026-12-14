@@ -137,6 +137,7 @@ The following are **known behaviors and not bounty-eligible**:
 - Receiving intended tracking data.
 - Injecting or manipulating tracking data.
 - Receiving models via the "send model to phone" functionality that were not requested.
+- "WordPress/website misconfigurations" or insecure passwords for beta pages on WordPress/Steam. Please do not contact me about this.
 
 > **Still in scope:** RCE or unauthorized access to sensitive information beyond the intended tracking functionality, subject to the other rules.
 
